@@ -86,6 +86,7 @@ nav:
 
   - Kapitel 6 - Proteinfaltung:
       - Überblick: proteinfaltung/index.md
+      - COX-LABOR – Wirkstoffdocking: proteinfaltung/cox-labor.md
       - KI-Strukturmodell-Labor: proteinfaltung/KI_Strukturmodelllabor.md
 
   - Viewer für Strukturdateien: viewer.md
