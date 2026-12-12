@@ -29,6 +29,7 @@ extra_javascript:
 
 nav:
   - Startseite - Linkhub - Kompass: index.md
+  - Teil 3 – Vom Messen zum Modellieren: teil-3.md
   - NAWI - KI aktuell 🚀: aktuell.md
 
   - Kapitel 1 - KI-Assistenten und Agenten:
@@ -76,18 +77,20 @@ nav:
           - Datenexport und Weiterverarbeitung: analytik/photometrie-datenexport.md
           - Quellen und Modellgrenzen: analytik/photometrie-quellen-modellgrenzen.md
           
-      - DATEN-LAB: analytik/messwert-lab.md
+  - Kapitel 5 - Molekülwerkstatt:
+      - Werkstatt und Werkzeuge: molekuellabore/index.md
+      - Forschungswege und Aufgaben: molekuellabore/lernpfade.md
+      - Cyclohexan – Artikelbeispiel: molekuellabore/cyclohexan.md
+      - MOLLAB PRO – Strukturansichten: molekuellabore/mol_lab_pro.md
+      - MOL_LAB Didactic – Lernlabor: molekuellabore/mol_lab_didactic.md
+      - MOL_LAB – Rechenlabor: molekuellabore/mol_lab_scientific.md
 
-  - Kapitel 5 - Moleküllabore:
-      - Überblick: molekuellabore/index.md
-      - MOL_LAB DIDACTIC: molekuellabore/mol_lab_didactic.md
-      - Lernpfade: molekuellabore/lernpfade.md
-      - MOL_LAB scientific: molekuellabore/mol_lab_scientific.md
-
-  - Kapitel 6 - Proteinfaltung:
+  - Kapitel 6 - Proteine und Wirkstoffdocking:
       - Überblick: proteinfaltung/index.md
+      - GEN-PROTEINWERKSTATT / GPL: proteinfaltung/gen-proteinwerkstatt.md
+      - TC5b/W6G – Artikelbeispiel: proteinfaltung/tc5b-w6g.md
       - COX-LABOR – Wirkstoffdocking: proteinfaltung/cox-labor.md
-      - KI-Strukturmodell-Labor: proteinfaltung/KI_Strukturmodelllabor.md
+      - Weitere Beispiele im KI-Strukturmodell-Labor: proteinfaltung/KI_Strukturmodelllabor.md
 
   - Viewer für Strukturdateien: viewer.md
 

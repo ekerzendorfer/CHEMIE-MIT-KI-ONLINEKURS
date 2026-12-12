@@ -1,6 +1,17 @@
 # Überblick – Proteinfaltung und Wirkstoffbindung
 
-Wie hängt die räumliche Gestalt eines Proteins mit seiner Funktion zusammen? Und wie lassen sich KI-Vorhersagen sinnvoll mit experimentellen Strukturen vergleichen? Dieses Kapitel führt von der Betrachtung eines Moleküls zu begründeten Aussagen über seine Struktur, mögliche Wechselwirkungen und die Grenzen eines Modells.
+Wie hängt die räumliche Gestalt eines Proteins mit seiner Funktion zusammen? Und wie lassen sich KI-Vorhersagen sinnvoll mit experimentellen Strukturen vergleichen? Die Forschungswege in diesem Kapitel verbinden genetischen Code, Proteinstruktur und Wirkstoffbindung. SchülerInnen formulieren eine Vermutung, untersuchen vorbereitete Daten und begründen, wie weit ihre Aussage reicht.
+
+[Zu Teil 3: Vom Messen zum Modellieren](../teil-3.md){ .md-button }
+
+## GEN-PROTEINWERKSTATT – von der Sequenz zur Struktur
+
+Der gemeinsame Einstieg heißt in der App **GEN-PROTEINLABOR · GPL**. Er führt zu GENLAB und PROTEINLABOR und bündelt vier Fragen: Was folgt aus einer Basenfolge? Wie bindet Acetazolamid an die Carboanhydrase? Was verändert der Austausch H94N? Und wie lässt sich ein Fluoreszenz-Farbwechsel mit einer Sequenzänderung verbinden?
+
+Für den Einstieg zu Teil 3 eignet sich **TC5b/W6G**: An einem Miniprotein mit 20 Aminosäuren werden die Codonübersetzung, eine experimentelle NMR-Referenz und zwei vorbereitete KI-Modelle untersucht. Alle fünf Stationen lassen sich ohne eigene Strukturrechnung bearbeiten.
+
+[GEN-PROTEINWERKSTATT: Wege und Werkzeuge](gen-proteinwerkstatt.md){ .md-button .md-button--primary }
+[TC5b/W6G: geführter Forschungsweg](tc5b-w6g.md){ .md-button }
 
 ## COX-LABOR – Wirkstoffdocking
 
@@ -10,8 +21,18 @@ Der Kurseintrag enthält den vollständigen illustrierten Lehrkräfteband mit me
 
 [COX-LABOR – Wirkstoffdocking](cox-labor.md){ .md-button .md-button--primary }
 
-## KI-Strukturmodell-Labor
+## Worauf beruht die Aussage?
 
-Weitere Beispiele lenken den Blick auf Proteinstruktur, Beweglichkeit und biologische Zustände. Die Begleitung behandelt unter anderem Ubiquitin, Trp-cage, Calmodulin und das Maltose-Bindeprotein.
+| Grundlage | Beispiele in den Forschungswegen | Was sie liefert |
+|---|---|---|
+| Regelbasierte Verarbeitung und geometrische Berechnung | Codonübersetzung, Atomabstände, Strukturüberlagerung und RMSD | Eine aus Eingaben und festgelegten Verfahren abgeleitete Aussage |
+| KI-Vorhersage | Mit ColabFold vorbereitete Proteinmodelle; Boltz-2- und AlphaFold-3-Modelle im COX-LABOR | Eine berechnete Strukturhypothese mit methodenabhängigen Angaben zum Modellvertrauen |
+| Experimentelle Evidenz | NMR- und Röntgenstrukturen, ergänzende Messungen zur Funktion | Befunde unter den jeweiligen Versuchsbedingungen, mit eigenen Grenzen und Unsicherheiten |
 
-[Zum KI-Strukturmodell-Labor](KI_Strukturmodelllabor.md)
+Das Drehen einer Struktur im Browser und ihre Überlagerung mit einer zweiten Struktur sind keine neuen KI-Vorhersagen. Auch ein gutes Overlay belegt für sich allein weder gleiche Aktivität noch gleiche Stabilität. Diese Unterscheidung wird im [TC5b-Forschungsweg](tc5b-w6g.md) und im [COX-Lehrkräfteband](cox-labor.md) an konkreten Daten ausgearbeitet.
+
+## Weitere Strukturbeispiele
+
+Die ergänzende Seite zum KI-Strukturmodell-Labor behandelt Ubiquitin, Trp-cage, Calmodulin und das Maltose-Bindeprotein. Sie erweitert den Blick auf Ionenbindung, unterschiedliche Konformationen und die Grenzen einer einzelnen Strukturansicht.
+
+[Zusätzliche Beispiele im KI-Strukturmodell-Labor](KI_Strukturmodelllabor.md)

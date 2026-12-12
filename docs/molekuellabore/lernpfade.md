@@ -1,57 +1,67 @@
-# Lernpfade mit MOL_LAB DIDACTIC
+# Forschungswege und weitere Themenaufgaben
 
-Diese Seite führt Schritt für Schritt durch ausgewählte Lernpfade mit **MOL_LAB DIDACTIC**.
+Die **MOLEKÜLWERKSTATT** führt durch neun konkrete Fälle. Wähle einen Fall, notiere zuerst eine Vermutung und öffne dann das vorgeschlagene Werkzeug. Die Werkstatt bleibt der Ort für die eigenen Beobachtungen, die chemische Deutung und das Forschungsprotokoll.
 
-Die Lernpfade sind keine vollständigen Arbeitsblätter. Sie sollen Lehrkräften und Schüler:innen helfen, das Tool gezielt zu verwenden und nicht nur beliebige Moleküle anzuklicken. Im Mittelpunkt steht immer die Frage:
+**[Werkstatt öffnen](https://ekerzendorfer.github.io/MOLEKUELWERKSTATT/)** · [Werkzeuge und Arbeitsweise](index.md)
 
-> Was kann ich aus dem Bauplan eines Moleküls über seine Eigenschaften und seine Reaktivität ableiten?
+## Die neun Forschungswege
 
-!!! note "Arbeitsprinzip"
-    Beobachten – Vergleichen – Vermuten – Prüfen – Begründen.
-
----
-
-## Vor dem Start
-
-Öffne zuerst **MOL_LAB DIDACTIC** und führe im Colab-Notebook alle Zellen aus.
-
-Danach arbeitest du mit der Benutzeroberfläche am Ende des Notebooks.
-
-Empfohlener Grundablauf bei jeder Station:
-
-1. Modul auswählen.
-2. Molekül oder Vergleichspaar auswählen.
-3. 2D-Struktur betrachten.
-4. 3D-Modell drehen und räumliche Form untersuchen.
-5. Polare und unpolare Bereiche suchen.
-6. Vermutungsfrage beantworten.
-7. Erklärung, Modellgrenze und gegebenenfalls Reaktivitäts-Hinweis lesen.
-8. Protokolltext erzeugen und als Grundlage für Notizen verwenden.
-
-!!! tip "Für Schüler:innen"
-    Klicke nicht sofort auf die Erklärung. Formuliere zuerst eine eigene Vermutung.
-
----
-
-## Überblick über die Lernpfade
-
-| Lernpfad | Thema | Zentrale Frage |
+| Fall und direkter Einstieg | Leitfrage | Untersuchung im Lernlabor |
 |---|---|---|
-| 1 | Polarität und Löslichkeit | Warum sind manche Moleküle gut wasserlöslich und andere kaum? |
-| 2 | Isomerie | Warum können Stoffe mit gleicher Summenformel völlig unterschiedliche Eigenschaften haben? |
-| 3 | Funktionelle Gruppen und Reaktivität | Warum reagieren manche Moleküle leichter als andere? |
-| 4 | Konformere | Warum besitzt ein Molekül nicht nur eine einzige räumliche Form? |
-| 5 | Wirkstoffe und Biomoleküle | Wie helfen Strukturmerkmale beim Verstehen bekannter Moleküle? |
+| [**MW-001 · Ethanol/Dimethylether**](https://ekerzendorfer.github.io/MOLEKUELWERKSTATT/?case=MW-001#aufgabe) | Warum können Stoffe mit gleicher Summenformel unterschiedliche Eigenschaften besitzen? | Isomerie: Alkohol- und Ethergruppe, Wasserstoffbrücken und Stoffdaten vergleichen. |
+| [**MW-002 · Wasser/H₂S**](https://ekerzendorfer.github.io/MOLEKUELWERKSTATT/?case=MW-002#aufgabe) | Warum ist Wasser bei Raumtemperatur flüssig, Schwefelwasserstoff gasförmig? | Polarität und Löslichkeit: Bindungen, zwischenmolekulare Wechselwirkungen und Siedetemperaturen vergleichen. |
+| [**MW-009 · Propanal/Aceton**](https://ekerzendorfer.github.io/MOLEKUELWERKSTATT/?case=MW-009#aufgabe) | Was verändert die Bindungsumgebung des Carbonyl-C? | Isomerie: Struktur und Stoffdaten vergleichen; die unterschiedliche Reaktion bei milder Oxidation chemisch begründen. |
+| [**MW-015 · Molekülform und Dipole**](https://ekerzendorfer.github.io/MOLEKUELWERKSTATT/?case=MW-015#aufgabe) | Wann ergibt die räumliche Anordnung polarer Bindungen einen Gesamtdipol? | CO₂, Wasser, Ammoniak oder Methan: Geometrie, qualitative Bindungsdipole und Vektoraddition untersuchen. |
+| [**MW-024 · Cyclohexan**](https://ekerzendorfer.github.io/MOLEKUELWERKSTATT/?case=MW-024#aufgabe) | Warum ist die Sesselstruktur günstig? | Konformere: vier gezielte Ringformen und ihre relativen MMFF-Potentiale vergleichen; Minima und Nichtminima unterscheiden. |
+| [**MW-012 · D-/L-Alanin**](https://ekerzendorfer.github.io/MOLEKUELWERKSTATT/?case=MW-012#aufgabe) | Lässt sich ein Spiegelbild durch Drehen zur Deckung bringen? | Isomerie: stereogenes Zentrum, Enantiomerie und die verschiedenen Konfigurationsbezeichnungen untersuchen. |
+| [**MW-014 · Malein-/Fumarsäure**](https://ekerzendorfer.github.io/MOLEKUELWERKSTATT/?case=MW-014#aufgabe) | Welche Folgen hat die Anordnung an einer Doppelbindung? | Isomerie: Z/E, räumliche Nähe und experimentelle Stoffeigenschaften vergleichen. |
+| [**MW-013 · Glucose/Mutarotation**](https://ekerzendorfer.github.io/MOLEKUELWERKSTATT/?case=MW-013#aufgabe) | Wie hängen Ringbildung, Anomerie und die Änderung der optischen Drehung zusammen? | Glucose-Lernweg: offene Kette, α- und β-Form vergleichen und experimentelle Referenzwerte deuten. |
+| [**MW-027 · Wirkstoffstrukturen**](https://ekerzendorfer.github.io/MOLEKUELWERKSTATT/?case=MW-027#aufgabe) | Welche Wechselwirkungen sind denkbar, und was bleibt ohne Proteinuntersuchung offen? | Ibuprofen, Acetazolamid, Acetylsalicylsäure oder Atorvastatin: funktionelle Gruppen, Stoffform und räumliche Gestalt untersuchen. |
+
+### Beispiel aus Teil 3: Cyclohexan
+
+Die **[ausführliche Cyclohexan-Anleitung](cyclohexan.md)** begleitet den Weg von der ersten Vermutung über den Vergleich im Lernlabor zur eigenen Erklärung. Wer weiterforschen möchte, kann anschließend im Rechenlabor prüfen, warum eine freie Minimasuche nicht dieselben vier Formen liefert.
+
+### Von der Molekülstruktur zum Protein
+
+MW-027 bietet einen Anschluss an die weiteren Werkstätten: Bei Ibuprofen führt der Weg zum **[COX-LAB](../proteinfaltung/cox-labor.md)**, bei Acetazolamid zur **[GEN-/Proteinwerkstatt](../proteinfaltung/gen-proteinwerkstatt.md)**. Die Struktur des freien Wirkstoffs liefert dafür erste Fragen zu möglichen Kontakten. Eine tatsächliche Bindungslage oder Wirkung lässt sich daraus allein nicht ableiten.
+
+## Eigene Ergebnisse sichern
+
+Bearbeite die Schritte **Vermuten – Untersuchen – Deuten – Sichern**. Trage Beobachtungen aus den Werkzeugen selbst in die Werkstatt ein. Unterscheide dabei:
+
+- regelbasierte Strukturmerkmale, etwa die Zahl möglicher H-Brücken-Donoren;
+- berechnete Geometrien und Modellwerte;
+- experimentelle Daten aus einer angegebenen Quelle;
+- deine daraus abgeleitete chemische Erklärung.
+
+Kopiere oder exportiere am Ende dein Forschungsprotokoll. Die gespeicherten Notizen im Browser und ein vorbereiteter Protokolltext des Lernlabors sind unterschiedliche Arbeitsmittel.
+
+## Weitere Themenaufgaben mit DIDACTIC
+
+Die folgenden fünf Lernpfade sind eine **ergänzende Aufgabensammlung**. Sie enthalten auch Beispiele, die keinen eigenen MW-Fall besitzen. Lehrkräfte können einzelne Stationen für Wiederholung, Vertiefung oder Unterrichtsgespräche auswählen.
+
+[**DIDACTIC in Colab öffnen**](https://colab.research.google.com/github/ekerzendorfer/MOL_LAB_DIDACTIC/blob/main/MOL_LAB_DIDACTIC_v0_4_2.ipynb) und **Laufzeit → Alle ausführen** wählen. Die [Bedienanleitung](mol_lab_didactic.md) erklärt die Module und die Herkunft der angezeigten Daten.
+
+| Themenpfad | Schwerpunkt | Verbindung zu Werkstattfällen |
+|---|---|---|
+| 1 | Polarität und Löslichkeit | MW-002, MW-015 |
+| 2 | Isomerie | MW-001, MW-009, MW-012, MW-014, MW-013 |
+| 3 | Funktionelle Gruppen und Reaktivität | Besonders MW-009 und MW-027 |
+| 4 | Konformere | MW-024 |
+| 5 | Wirkstoffe und Biomoleküle | MW-027 und Übergang zu Proteinen |
+
+Bei allen Stationen gilt: Betrachte die Struktur, formuliere eine eigene Vermutung, prüfe sie am Vergleich und lies erst dann die Erläuterung. Die folgenden Kernaussagen dienen der Auswertung.
 
 ---
 
-# Lernpfad 1 – Polarität ist mehr als „O oder N im Molekül“
+## Lernpfad 1 – Polarität ist mehr als „O oder N im Molekül“
 
-## Ziel
+### Ziel
 
 In diesem Lernpfad geht es um Polarität, Wasserlöslichkeit und zwischenmolekulare Wechselwirkungen.
 
-Schüler:innen sollen erkennen:
+SchülerInnen sollen erkennen:
 
 - Eine polare Bindung macht nicht automatisch ein polares Molekül.
 - Ein Sauerstoff- oder Stickstoffatom allein garantiert keine gute Wasserlöslichkeit.
@@ -59,7 +69,7 @@ Schüler:innen sollen erkennen:
 - Große unpolare Molekülteile können polare Gruppen „überstimmen“.
 - Molekülform, Größe und Oberfläche beeinflussen Stoffeigenschaften.
 
-## Typische Fehlvorstellungen
+### Typische Fehlvorstellungen
 
 | Fehlvorstellung | Warum sie problematisch ist |
 |---|---|
@@ -68,7 +78,9 @@ Schüler:innen sollen erkennen:
 | „Polare Bindungen machen das Molekül polar.“ | Die räumliche Anordnung kann Bindungsdipole aufheben. |
 | „Unpolare Stoffe sind alle ähnlich.“ | Molekülgröße und London-Kräfte unterscheiden sich stark. |
 
-## Station 1: Wasser
+### Station 1: Wasser
+
+**Werkstattanschluss:** [MW-002 – Wasser/H₂S](https://ekerzendorfer.github.io/MOLEKUELWERKSTATT/?case=MW-002#aufgabe). Ergänze den Vergleich mit Schwefelwasserstoff und prüfe deine Erklärung an den Siedetemperaturen.
 
 **Modul:** Polarität und Löslichkeit  
 **Auftrag:** Untersuche Wasser als Ausgangspunkt.
@@ -90,7 +102,9 @@ Wasser ist klein, stark polar und kann als Donor und Akzeptor Wasserstoffbrücke
 
 ---
 
-## Station 2: Kohlenstoffdioxid
+### Station 2: Kohlenstoffdioxid
+
+**Werkstattanschluss:** [MW-015 – Molekülform und Dipole](https://ekerzendorfer.github.io/MOLEKUELWERKSTATT/?case=MW-015#aufgabe). Die qualitative Vektoraddition kann auch an Wasser, Ammoniak und Methan untersucht werden; experimentelle Dipolmomente werden getrennt betrachtet.
 
 **Modul:** Polarität und Löslichkeit  
 **Auftrag:** Untersuche CO₂ und vergleiche die polaren C=O-Bindungen mit der gesamten Molekülform.
@@ -115,7 +129,7 @@ Die Bindungsdipole der beiden C=O-Bindungen heben sich durch die lineare, symmet
 
 ---
 
-## Station 3: Ethanol vs. 1-Hexanol
+### Station 3: Ethanol vs. 1-Hexanol
 
 **Modul:** Polarität und Löslichkeit  
 **Auftrag:** Vergleiche Ethanol und 1-Hexanol.
@@ -126,8 +140,8 @@ Achte auf:
 - unterschiedliche Länge des Kohlenwasserstoffrests
 - logP
 - TPSA
-- Wasserlöslichkeits-Tendenz
-- didaktische Polaritätsoberfläche
+- experimentelle Wasserlöslichkeit mit ihren Bedingungen
+- Elementoberfläche (Elementfarben, keine gemessene Polarität)
 
 **Leitfrage:**
 
@@ -137,7 +151,7 @@ Achte auf:
 
 1. Markiere gedanklich die OH-Gruppe in beiden Molekülen.
 2. Vergleiche die unpolaren Molekülteile.
-3. Deute logP und Wasserlöslichkeits-Tendenz.
+3. Vergleiche den berechneten logP mit den getrennt angegebenen experimentellen Löslichkeitsdaten.
 4. Formuliere eine Erklärung in einem Satz.
 
 **Erwartete Kernaussage:**
@@ -146,7 +160,7 @@ Beide Moleküle besitzen eine OH-Gruppe und können Wasserstoffbrücken bilden. 
 
 ---
 
-## Station 4: Diethylether vs. Diethylenglycol
+### Station 4: Diethylether vs. Diethylenglycol
 
 **Modul:** Polarität und Löslichkeit  
 **Auftrag:** Vergleiche ein Molekül mit Ether-Sauerstoff mit einem Molekül mit mehreren OH-Gruppen.
@@ -168,7 +182,7 @@ Diethylether besitzt zwar ein Sauerstoffatom, kann aber keine Wasserstoffbrücke
 
 ---
 
-## Station 5: Essigsäure vs. Palmitinsäure
+### Station 5: Essigsäure vs. Palmitinsäure
 
 **Modul:** Polarität und Löslichkeit  
 **Auftrag:** Vergleiche eine kleine Carbonsäure mit einer langkettigen Carbonsäure.
@@ -190,7 +204,7 @@ Die COOH-Gruppe ist polar und kann Wasserstoffbrücken bilden. Bei Palmitinsäur
 
 ---
 
-## Ergebnissicherung zu Lernpfad 1
+### Ergebnissicherung zu Lernpfad 1
 
 Formuliere zu mindestens zwei Beispielen einen Satz nach diesem Muster:
 
@@ -204,20 +218,20 @@ Beispiele:
 
 ---
 
-# Lernpfad 2 – Gleiche Summenformel, andere Eigenschaften
+## Lernpfad 2 – Gleiche Summenformel, andere Eigenschaften
 
-## Ziel
+### Ziel
 
 In diesem Lernpfad geht es um Isomerie.
 
-Schüler:innen sollen erkennen:
+SchülerInnen sollen erkennen:
 
 - Gleiche Summenformel bedeutet nicht gleiche Struktur.
 - Unterschiedliche Struktur führt zu unterschiedlichen Eigenschaften.
 - Funktionelle Gruppen und räumliche Anordnung sind entscheidend.
 - Isomere können sich in Siedepunkt, Löslichkeit, Reaktivität und biologischer Wirkung unterscheiden.
 
-## Typische Fehlvorstellungen
+### Typische Fehlvorstellungen
 
 | Fehlvorstellung | Warum sie problematisch ist |
 |---|---|
@@ -227,7 +241,9 @@ Schüler:innen sollen erkennen:
 
 ---
 
-## Station 1: Ethanol vs. Dimethylether
+### Station 1: Ethanol vs. Dimethylether
+
+**Werkstattanschluss:** [MW-001](https://ekerzendorfer.github.io/MOLEKUELWERKSTATT/?case=MW-001#aufgabe).
 
 **Modul:** Isomerie  
 **Auftrag:** Vergleiche zwei Stoffe mit gleicher Summenformel.
@@ -250,7 +266,9 @@ Ethanol besitzt eine OH-Gruppe und kann Wasserstoffbrücken spenden und aufnehme
 
 ---
 
-## Station 2: Propanal vs. Aceton
+### Station 2: Propanal vs. Aceton
+
+**Werkstattanschluss:** [MW-009](https://ekerzendorfer.github.io/MOLEKUELWERKSTATT/?case=MW-009#aufgabe). Die Reaktivitätshinweise sind hinterlegtes Fachwissen; die Fehling-Probe wird nicht in der App simuliert.
 
 **Modul:** Isomerie  
 **Auftrag:** Vergleiche Aldehyd und Keton mit gleicher Summenformel.
@@ -275,7 +293,7 @@ Beide Moleküle besitzen eine C=O-Gruppe. Beim Aldehyd ist das Carbonyl-C meist 
 
 ---
 
-## Station 3: Butan vs. Isobutan
+### Station 3: Butan vs. Isobutan
 
 **Modul:** Isomerie  
 **Auftrag:** Vergleiche unverzweigtes und verzweigtes Alkan.
@@ -298,7 +316,7 @@ Unverzweigte Moleküle können größere Kontaktflächen ausbilden als stark ver
 
 ---
 
-## Station 4: Propansäure vs. Essigsäuremethylester
+### Station 4: Propansäure vs. Essigsäuremethylester
 
 **Modul:** Isomerie  
 **Auftrag:** Vergleiche Carbonsäure und Ester mit gleicher Summenformel.
@@ -321,7 +339,9 @@ Propansäure besitzt eine Carboxylgruppe und kann als Säure reagieren. Essigsä
 
 ---
 
-## Station 5: Maleinsäure vs. Fumarsäure
+### Station 5: Maleinsäure vs. Fumarsäure
+
+**Werkstattanschluss:** [MW-014](https://ekerzendorfer.github.io/MOLEKUELWERKSTATT/?case=MW-014#aufgabe). Bei diesem Paar entspricht Maleinsäure der Z-/cis- und Fumarsäure der E-/trans-Anordnung.
 
 **Modul:** Isomerie  
 **Auftrag:** Vergleiche cis- und trans-Isomerie.
@@ -344,7 +364,9 @@ Bei Maleinsäure liegen die COOH-Gruppen auf derselben Seite und können anders 
 
 ---
 
-## Station 6: D-Alanin vs. L-Alanin
+### Station 6: D-Alanin vs. L-Alanin
+
+**Werkstattanschluss:** [MW-012](https://ekerzendorfer.github.io/MOLEKUELWERKSTATT/?case=MW-012#aufgabe).
 
 **Modul:** Isomerie  
 **Auftrag:** Betrachte Chiralität als besondere Form der Isomerie.
@@ -362,11 +384,25 @@ Achte auf:
 
 **Erwartete Kernaussage:**
 
-D- und L-Alanin besitzen dieselbe Summenformel und dieselben funktionellen Gruppen, unterscheiden sich aber in der räumlichen Anordnung. In biologischen Systemen können solche Unterschiede entscheidend sein, weil Enzyme und Rezeptoren selbst chiral sind.
+D- und L-Alanin besitzen dieselbe Summenformel und dieselben funktionellen Gruppen, unterscheiden sich aber in der räumlichen Anordnung. Prüfe, ob die Modelle durch reines Drehen und Verschieben zur Deckung gebracht werden können. In biologischen Systemen können solche Unterschiede entscheidend sein, weil Enzyme und Rezeptoren selbst chiral sind. D/L bezeichnet die relative Konfiguration, R/S eine nach CIP-Regeln bestimmte absolute Konfiguration; daraus folgt nicht unmittelbar das Vorzeichen der optischen Drehung.
 
 ---
 
-## Ergebnissicherung zu Lernpfad 2
+### Zusatzstation: Glucose und Mutarotation
+
+**Forschungsweg:** [MW-013](https://ekerzendorfer.github.io/MOLEKUELWERKSTATT/?case=MW-013#aufgabe)
+
+**Modul:** Isomerie → eigener Glucose-Lernweg
+
+Vergleiche die offene D-Glucose mit α- und β-D-Glucopyranose. Verfolge, welche Atome am Ringschluss beteiligt sind und welches stereogene Zentrum neu entsteht. Vergleiche anschließend die in der Werkstatt angegebenen experimentellen Drehungen von α- und β-reichen Lösungen und ihren gemeinsamen Endwert.
+
+**Erwartete Kernaussage:**
+
+Bei der intramolekularen Halbacetalbildung entsteht das anomere Zentrum an C1, ohne dass Wasser abgespalten wird. α und β sind Anomere und damit Diastereomere. Sie können über die offene Kette ineinander übergehen. Die Änderung der optischen Drehung belegt eine Veränderung der Zusammensetzung in Lösung; die drei Modellbilder berechnen diese Zeitentwicklung nicht.
+
+---
+
+### Ergebnissicherung zu Lernpfad 2
 
 Formuliere für mindestens zwei Isomerenpaare:
 
@@ -381,13 +417,13 @@ Merksatz:
 
 ---
 
-# Lernpfad 3 – Funktionelle Gruppen und Reaktivität
+## Lernpfad 3 – Funktionelle Gruppen und Reaktivität
 
-## Ziel
+### Ziel
 
 In diesem Lernpfad geht es um funktionelle Gruppen als Zentren typischer chemischer Reaktionen.
 
-Schüler:innen sollen erkennen:
+SchülerInnen sollen erkennen:
 
 - Funktionelle Gruppen bestimmen viele Eigenschaften eines Moleküls.
 - Reaktivität ist nicht überall im Molekül gleich verteilt.
@@ -395,7 +431,7 @@ Schüler:innen sollen erkennen:
 - Reaktivität hängt vom Reaktionspartner und den Bedingungen ab.
 - Ein allgemeiner Zahlenwert für „Reaktivität“ wäre irreführend.
 
-## Typische Fehlvorstellungen
+### Typische Fehlvorstellungen
 
 | Fehlvorstellung | Warum sie problematisch ist |
 |---|---|
@@ -405,7 +441,7 @@ Schüler:innen sollen erkennen:
 
 ---
 
-## Der Dreischritt der Reaktivitäts-Hinweise
+### Der Dreischritt der Reaktivitäts-Hinweise
 
 MOL_LAB DIDACTIC verwendet bei ausgewählten Molekülen einen qualitativen Dreischritt:
 
@@ -423,7 +459,7 @@ MOL_LAB DIDACTIC verwendet bei ausgewählten Molekülen einen qualitativen Dreis
 
 ---
 
-## Station 1: Alkan als wenig reaktives Vergleichsbeispiel
+### Station 1: Alkan als wenig reaktives Vergleichsbeispiel
 
 **Modul:** Funktionelle Gruppen oder Konformere  
 **Auftrag:** Betrachte ein einfaches Alkan als Vergleich.
@@ -445,7 +481,7 @@ Alkane enthalten keine stark polaren funktionellen Gruppen. Die C–C- und C–H
 
 ---
 
-## Station 2: Ethanol
+### Station 2: Ethanol
 
 **Modul:** Funktionelle Gruppen  
 **Auftrag:** Untersuche die OH-Gruppe.
@@ -467,7 +503,7 @@ Die OH-Gruppe macht Ethanol polar, ermöglicht Wasserstoffbrücken und eröffnet
 
 ---
 
-## Station 3: Methanal
+### Station 3: Methanal
 
 **Modul:** Funktionelle Gruppen  
 **Auftrag:** Untersuche die Aldehydgruppe.
@@ -489,7 +525,7 @@ Die Carbonylgruppe polarisiert die C=O-Bindung. Das Carbonyl-Kohlenstoffatom ist
 
 ---
 
-## Station 4: Aceton
+### Station 4: Aceton
 
 **Modul:** Funktionelle Gruppen  
 **Auftrag:** Vergleiche Aceton mit Methanal oder Propanal.
@@ -511,7 +547,7 @@ Ketone besitzen ebenfalls eine Carbonylgruppe. Die Alkylreste beeinflussen jedoc
 
 ---
 
-## Station 5: Essigsäure
+### Station 5: Essigsäure
 
 **Modul:** Funktionelle Gruppen  
 **Auftrag:** Untersuche die Carboxylgruppe.
@@ -534,7 +570,7 @@ Die Carboxylgruppe stabilisiert das nach Protonenabgabe entstehende Carboxylat-I
 
 ---
 
-## Station 6: Ethylacetat
+### Station 6: Ethylacetat
 
 **Modul:** Funktionelle Gruppen  
 **Auftrag:** Untersuche die Estergruppe.
@@ -556,7 +592,7 @@ Ester besitzen keine COOH-Gruppe und zeigen daher kein typisches Säureverhalten
 
 ---
 
-## Station 7: Salicylsäure oder Vanillin
+### Station 7: Salicylsäure oder Vanillin
 
 **Modul:** Funktionelle Gruppen / Wirkstoffe und Biomoleküle  
 **Auftrag:** Untersuche ein Molekül mit mehreren funktionellen Gruppen.
@@ -578,7 +614,7 @@ Bei Molekülen mit mehreren funktionellen Gruppen wirken mehrere Strukturmerkmal
 
 ---
 
-## Ergebnissicherung zu Lernpfad 3
+### Ergebnissicherung zu Lernpfad 3
 
 Bearbeite für drei Moleküle:
 
@@ -594,21 +630,21 @@ Merksatz:
 
 ---
 
-# Lernpfad 4 – Moleküle sind beweglich: Konformere
+## Lernpfad 4 – Moleküle sind beweglich: Konformere
 
-## Ziel
+### Ziel
 
 In diesem Lernpfad geht es um die räumliche Beweglichkeit von Molekülen.
 
-Schüler:innen sollen erkennen:
+SchülerInnen sollen erkennen:
 
 - Moleküle sind keine starren Gebilde.
 - Drehungen um Einfachbindungen erzeugen verschiedene räumliche Anordnungen.
 - Nicht alle Anordnungen sind gleich günstig.
-- Energetisch günstige Konformere treten häufiger auf.
+- Die relative Modellenergie hilft beim Vergleich; reale Konformeranteile hängen unter anderem auch von Entropie, Temperatur und Umgebung ab.
 - Räumliche Nähe von Gruppen kann Stabilität und Eigenschaften beeinflussen.
 
-## Typische Fehlvorstellungen
+### Typische Fehlvorstellungen
 
 | Fehlvorstellung | Warum sie problematisch ist |
 |---|---|
@@ -618,7 +654,7 @@ Schüler:innen sollen erkennen:
 
 ---
 
-## Station 1: Butan
+### Station 1: Butan
 
 **Modul:** Konformere  
 **Auftrag:** Untersuche die Konformere von Butan.
@@ -640,7 +676,7 @@ Wenn größere Gruppen weiter voneinander entfernt sind, ist die Konformation me
 
 ---
 
-## Station 2: n-Pentan
+### Station 2: n-Pentan
 
 **Modul:** Konformere  
 **Auftrag:** Vergleiche n-Pentan mit Butan.
@@ -662,7 +698,7 @@ Mit jeder zusätzlichen drehbaren Einfachbindung entstehen weitere räumliche M�
 
 ---
 
-## Station 3: 1,2-Dichlorethan
+### Station 3: 1,2-Dichlorethan
 
 **Modul:** Konformere  
 **Auftrag:** Untersuche den Einfluss polarer Bindungen und größerer Atome.
@@ -684,7 +720,7 @@ Die Stellung der C–Cl-Bindungen verändert Abstand und Ausrichtung polarer Bin
 
 ---
 
-## Station 4: Ethylenglykol
+### Station 4: Ethylenglykol
 
 **Modul:** Konformere  
 **Auftrag:** Untersuche ein Molekül mit zwei OH-Gruppen.
@@ -706,29 +742,24 @@ Polare Gruppen können durch räumliche Nähe zusätzliche Wechselwirkungen erm�
 
 ---
 
-## Station 5: Cyclohexan
+### Station 5: Cyclohexan
 
 **Modul:** Konformere  
-**Auftrag:** Betrachte die besondere Beweglichkeit eines Ringsystems.
+**Auftrag:** Bearbeite [MW-024 in der Werkstatt](https://ekerzendorfer.github.io/MOLEKUELWERKSTATT/?case=MW-024#aufgabe) mit der [begleitenden Kursanleitung](cyclohexan.md).
 
-Achte auf:
-
-- Sesselstruktur
-- räumliche Anordnung der Atome
-- Ring ist nicht flach
-- Unterschied zwischen 2D-Zeichnung und 3D-Modell
+Vergleiche Sessel, Twist-Boat, Wanne und Halbsessel. Beschreibe zuerst ihre räumliche Gestalt und lies dann die relativen MMFF-Potentiale sowie die Einordnung ab.
 
 **Leitfrage:**
 
-> Warum ist Cyclohexan kein flacher Ring?
+> Warum ist der Sessel günstig, und weshalb zeigt das Lernlabor auch Formen, die keine stabilen Minima sind?
 
 **Erwartete Kernaussage:**
 
-Cyclohexan nimmt eine räumliche Sesselstruktur ein, weil dadurch Bindungswinkel und räumliche Abstoßungen günstiger werden als in einer flachen Ringstruktur.
+Im Sessel sind Bindungswinkel und benachbarte Bindungsstellungen günstig. Das Twist-Boat ist ein höheres lokales Minimum. Die Wanne ist eine Sattelgeometrie; der Halbsessel wird als geometrisch eingeschränkte Referenz behandelt. Die vier Formen sind keine vier gleichartigen Ergebnisse einer freien Minimasuche. Ihre relativen Kraftfeldenergien sind keine experimentellen freien Energien oder nachgewiesenen Ringinversionsbarrieren.
 
 ---
 
-## Station 6: 2-Butanol
+### Station 6: 2-Butanol
 
 **Modul:** Konformere  
 **Auftrag:** Untersuche ein flexibles Molekül mit OH-Gruppe und Chiralitätszentrum.
@@ -750,7 +781,7 @@ Achte auf:
 
 ---
 
-## Ergebnissicherung zu Lernpfad 4
+### Ergebnissicherung zu Lernpfad 4
 
 Formuliere eine kurze Erklärung:
 
@@ -769,21 +800,23 @@ Merksatz:
 
 ---
 
-# Lernpfad 5 – Alltagsstoffe, Wirkstoffe und Biomoleküle
+## Lernpfad 5 – Alltagsstoffe, Wirkstoffe und Biomoleküle
 
-## Ziel
+**Werkstattanschluss:** [MW-027](https://ekerzendorfer.github.io/MOLEKUELWERKSTATT/?case=MW-027#aufgabe) führt durch Ibuprofen, Acetazolamid, Acetylsalicylsäure und Atorvastatin. Die weiteren Beispiele hier ergänzen den Fall für Unterricht und Wiederholung.
+
+### Ziel
 
 In diesem Lernpfad werden bekannte Moleküle untersucht.
 
-Schüler:innen sollen die bisher entwickelten Ideen anwenden:
+SchülerInnen sollen die bisher entwickelten Ideen anwenden:
 
 - funktionelle Gruppen erkennen
 - polare und unpolare Bereiche unterscheiden
 - Wasserlöslichkeit begründen
 - Reaktivitäts-Hinweise deuten
-- Molekülstruktur mit Wirkung oder Alltagsbezug verbinden
+- Molekülstruktur mit möglichen Wechselwirkungen und dem Alltagsbezug verbinden
 
-## Typische Fehlvorstellungen
+### Typische Fehlvorstellungen
 
 | Fehlvorstellung | Warum sie problematisch ist |
 |---|---|
@@ -793,7 +826,7 @@ Schüler:innen sollen die bisher entwickelten Ideen anwenden:
 
 ---
 
-## Station 1: Coffein
+### Station 1: Coffein
 
 **Modul:** Wirkstoffe und Biomoleküle  
 **Auftrag:** Untersuche ein bekanntes Alltagsmolekül.
@@ -815,7 +848,7 @@ Coffein enthält mehrere polare Atome, aber keine klassischen OH-Gruppen. Die Ge
 
 ---
 
-## Station 2: Paracetamol
+### Station 2: Paracetamol
 
 **Modul:** Wirkstoffe und Biomoleküle  
 **Auftrag:** Untersuche funktionelle Gruppen und polare Bereiche.
@@ -837,7 +870,7 @@ Paracetamol besitzt polare funktionelle Gruppen, aber auch einen aromatischen Ri
 
 ---
 
-## Station 3: Ibuprofen
+### Station 3: Ibuprofen
 
 **Modul:** Wirkstoffe und Biomoleküle  
 **Auftrag:** Vergleiche polare und unpolare Molekülteile.
@@ -847,7 +880,7 @@ Achte auf:
 - Carboxylgruppe
 - großer hydrophober Rest
 - aromatischer Ring
-- logP und Wasserlöslichkeitstendenz
+- berechneter logP und pH-abhängige Wasserlöslichkeit
 
 **Leitfrage:**
 
@@ -855,11 +888,11 @@ Achte auf:
 
 **Erwartete Kernaussage:**
 
-Die Carboxylgruppe ist polar und kann als Säure reagieren. Der große unpolare Molekülteil dominiert jedoch viele Eigenschaften und begrenzt die Wasserlöslichkeit.
+Die Carboxylgruppe kann deprotonieren. Die neutrale Säure besitzt einen großen unpolaren Molekülteil und ist nur begrenzt wasserlöslich; für die Löslichkeit muss zusätzlich der pH-Wert betrachtet werden. Das kuratierte Beispiel zeigt S-Ibuprofen als neutrale Säure. Es ist nicht automatisch die Stoffform oder Geometrie in der COX-Bindungstasche.
 
 ---
 
-## Station 4: Salicylsäure
+### Station 4: Salicylsäure
 
 **Modul:** Wirkstoffe und Biomoleküle / Funktionelle Gruppen  
 **Auftrag:** Untersuche ein Molekül mit Phenol- und Carboxylgruppe.
@@ -881,7 +914,7 @@ Salicylsäure besitzt mehrere funktionelle Gruppen, die gemeinsam Eigenschaften 
 
 ---
 
-## Station 5: Acetazolamid
+### Station 5: Acetazolamid
 
 **Modul:** Wirkstoffe und Biomoleküle  
 **Auftrag:** Untersuche ein Wirkstoffmolekül mit mehreren Heteroatomen.
@@ -903,7 +936,7 @@ Wirkstoffe binden nicht nur durch ihre Form, sondern auch durch polare Wechselwi
 
 ---
 
-## Station 6: Aminosäuren
+### Station 6: Aminosäuren
 
 **Beispiele:** Glycin, Alanin, Phenylalanin  
 **Modul:** Wirkstoffe und Biomoleküle  
@@ -927,7 +960,7 @@ Alle drei Moleküle besitzen Amino- und Carboxylgruppe. Die Seitenkette verände
 
 ---
 
-## Station 7: Ribose und Adenin
+### Station 7: Ribose und Adenin
 
 **Modul:** Wirkstoffe und Biomoleküle  
 **Auftrag:** Untersuche Bausteine von Nukleinsäuren.
@@ -949,7 +982,7 @@ Biomoleküle besitzen häufig mehrere polare Gruppen und definierte räumliche S
 
 ---
 
-## Station 8: Citronensäure
+### Station 8: Citronensäure
 
 **Modul:** Wirkstoffe und Biomoleküle  
 **Auftrag:** Untersuche ein zentrales Stoffwechselmolekül.
@@ -971,7 +1004,7 @@ Citronensäure besitzt mehrere Carboxylgruppen und eine OH-Gruppe. Dadurch kann 
 
 ---
 
-## Ergebnissicherung zu Lernpfad 5
+### Ergebnissicherung zu Lernpfad 5
 
 Wähle ein bekanntes Molekül und erstelle einen kurzen Steckbrief:
 
@@ -990,7 +1023,7 @@ Merksatz:
 
 ---
 
-# Abschluss: Vom Modell zur chemischen Aussage
+## Abschluss: Vom Modell zur chemischen Aussage
 
 Am Ende der Lernpfade solltest du nicht nur einzelne Moleküle betrachtet haben, sondern begründete chemische Aussagen formulieren können.
 
@@ -1008,3 +1041,11 @@ Beispiele:
 
 !!! success "Ziel erreicht"
     Wer aus einer Molekülstruktur eine begründete Aussage über Eigenschaften, Wechselwirkungen oder Reaktivität formulieren kann, verwendet das Molekülmodell chemisch sinnvoll.
+
+## Materialgrundlagen
+
+- [Aktuelle Aufgaben und Erläuterungen der MOLEKÜLWERKSTATT](https://github.com/ekerzendorfer/MOLEKUELWERKSTATT/blob/main/data/learning_paths.json)
+- [DIDACTIC: Module, Stoffdatenreferenzen und Modellgrenzen](https://github.com/ekerzendorfer/MOL_LAB_DIDACTIC/blob/main/README.md)
+- [MOL_LAB: ergänzende Konformersuche](https://github.com/ekerzendorfer/MOL_LAB/blob/main/README.md)
+
+[Zur Werkstattübersicht](index.md) · [Zum Einstieg in Teil 3](../teil-3.md)

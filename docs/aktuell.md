@@ -44,7 +44,7 @@ Kurz kuratierte Hinweise zu aktuellen Entwicklungen mit Schwerpunkt **Chemie**, 
 
 === "Tools & Praxis"
 
-    ### Neuer freier Molekülbaukasten: [VALENCESIM](www.valencesim.com)
+    ### Neuer freier Molekülbaukasten: [VALENCESIM](https://www.valencesim.com)
     ValenceSim ist eine browserbasierte Lern- und Modellierungsanwendung für Chemie. Sie ermöglicht es, Moleküle in einer 2D-Strukturformel zu zeichnen und anschließend als drehbares 3D-Modell darzustellen.
     
     ??? info "Mehr lesen"
@@ -60,11 +60,11 @@ Kurz kuratierte Hinweise zu aktuellen Entwicklungen mit Schwerpunkt **Chemie**, 
 
     --- 
 
-    ### Der Siegeszug der Multimodalität
-    Modelle wie ChatGPT-4o oder Gemini Advanced sind zu echten Experten der Bildanalyse gereift.
+    ### Multimodale KI: Abbildungen gemeinsam prüfen
+    Bei der Arbeit mit Bildern, Diagrammen und Texten ist eine präzise Fragestellung hilfreich. Eine KI-Auswertung lässt sich beispielsweise daran prüfen, ob sie Achsen, Einheiten und den dargestellten Wertebereich richtig erfasst.
     
     ??? tip "Praxis-Anwendung: Spektren und Diagramme"
-        Während frühere KIs bei komplexen Abbildungen oft rieten, können die aktuellen Modelle nun Titrationskurven, Phasendiagramme oder Spektren aus alten Lehrbüchern präzise auslesen und in skalierbare Vektorgrafiken (SVG) oder Excel-Wertetabellen übersetzen.
+        Lassen Sie SchülerInnen ausgewählte Werte einer Titrationskurve oder eines Spektrums zunächst selbst ablesen und mit einer KI-Auswertung vergleichen. Stimmen Skalen, Einheiten und Zahlenwerte? Welche Werte sind direkt ablesbar, welche wurden nur geschätzt? Eine daraus erzeugte Tabelle oder Grafik muss an der Originalabbildung geprüft und mit ihrer Quelle versehen werden.
 
     ---
 
@@ -72,61 +72,55 @@ Kurz kuratierte Hinweise zu aktuellen Entwicklungen mit Schwerpunkt **Chemie**, 
     Funktionen wie **"Artifacts"** revolutionieren die Erstellung von Lehrmaterial. Die KI generiert nicht mehr nur passiven Code, sondern liefert direkt im Browser voll funktionsfähige, interaktive HTML-Simulationen.
     
     ??? info "Mehrwert für den Unterricht"
-        Lehrkräfte ohne Programmierkenntnisse können maßgeschneiderte, interaktive Apps (wie den Gleichungstrainer) für ihre Klassen prompten. Da diese Apps lokal im Browser laufen, ist zudem maximaler Datenschutz gewährleistet.
+        Lehrkräfte ohne Programmierkenntnisse können mit KI-Unterstützung eigene interaktive Apps entwickeln. Fachliche Prüfung und praktische Erprobung bleiben Teil der Arbeit. Eine einzelne HTML-Datei kann Eingaben lokal verarbeiten; sie kann aber auch externe Dienste und Bibliotheken aufrufen. Entscheidend für die Datenverarbeitung ist daher, welche Verbindungen die konkrete App tatsächlich nutzt. Technischer Hintergrund: [Netzwerkanfragen aus dem Browser](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch).
 
     ---
 
-    ### NotebookLM: Sicherer Hafen für Fachtexte
-    Google NotebookLM hat sich als eines der sichersten Tools für den Unterricht etabliert, da es **ausschließlich** auf hochgeladenen Dokumenten (Skripte, Sicherheitsdatenblätter) basiert. "Halluzinationen" von chemischen Fakten sind damit praktisch ausgeschlossen.
+    ### NotebookLM: Fachtexte mit Quellenbezug bearbeiten
+    NotebookLM unterstützt die Arbeit mit ausgewählten Quellen, etwa Skripten oder Fachartikeln. Der Quellenbezug erleichtert die Überprüfung einer Antwort, garantiert aber keine Fehlerfreiheit. Auch Google weist auf mögliche unzutreffende Antworten hin. Fachliche Aussagen und die dazu angeführten Textstellen müssen deshalb zusammen geprüft werden. [Google-Hilfe zu fehlerhaften Antworten](https://support.google.com/notebooklm/answer/16179536).
     
     ??? success "Audio-Overviews (Podcast-Funktion)"
-        Eine faszinierende Funktion ist die Möglichkeit, aus trockenen Fachtexten auf Knopfdruck einen dynamischen, KI-generierten Audio-Dialog erstellen zu lassen – ein hervorragendes Mittel zur Binnendifferenzierung.
+        Ein KI-generierter Audio-Dialog kann einen zusätzlichen Zugang zu einem Fachtext bieten. Für den Unterricht empfiehlt sich eine konkrete Hörfrage; anschließend werden die wesentlichen Aussagen mit der Originalquelle verglichen.
 
 === "Schule & Didaktik"
 
-    ### Frühjahr 2026 — KI-Offloading und die "Illusion des Lernens"
-    Die Debatte, ob KI im Unterricht schlichtweg erlaubt oder verboten werden sollte, verfehlt das Ziel [cite: 11]. Die entscheidende Frage ist, *wie* und *wo* im Lernprozess KI platziert wird [cite: 11, 503]. Werden kognitive Anstrengungen vollständig an die KI ausgelagert ("Cognitive Offloading" [cite: 449]), riskieren Lernende eine gefährliche "Illusion des Lernens" [cite: 56], die bei ungestützten Aufgaben unweigerlich zusammenbricht [cite: 52, 56, 455].
+    ### Juni–August 2026 — KI-Offloading und die "Illusion des Lernens"
+    Eine gelungene Lösung mit KI-Hilfe zeigt noch nicht, was SchülerInnen anschließend selbstständig erklären oder anwenden können. Brcic und Frljic schlagen in ihrem Preprint *The Effortless Trap* ein Modell für den Zeitpunkt und die Art der KI-Unterstützung vor. Es ist eine didaktische Orientierung, kein allgemeingültiger Nachweis für die Wirksamkeit einer bestimmten Unterrichtsmethode. [Autorenfassung und Preprint](https://mariobrcic.com/publications/brcic-frljic-effortless-trap-2026/).
 
     ??? info "Mehr lesen"
-        **Fähigkeiten vs. Grundintelligenz**
-        KI wird uns voraussichtlich nicht die kognitiven Grundfähigkeiten rauben [cite: 459, 477, 479], führt aber bei vollständigem Auslagern von Übungen zum Verfall spezifischer Kompetenzen (Skill Decay) [cite: 457, 461, 469, 470]. 
+        **Fertigkeiten und kognitive Grundfähigkeiten unterscheiden**
+        Cash und KollegInnen diskutieren, dass das Auslagern geistiger Arbeit an KI den Erwerb und Erhalt bestimmter Fertigkeiten beeinträchtigen kann. Das Risiko hängt von der Nutzung ab. Daraus folgt keine gesicherte Aussage über einen allgemeinen Verlust von Intelligenz. Quelle: Cash, Kelly, Macnamara und Risko (2026), *Is AI making us stupid?*, **Trends in Cognitive Sciences 30**, 673–675. [DOI und Abstract](https://doi.org/10.1016/j.tics.2026.06.004).
 
-        **Das 6-Schritte-Modell des Lernens & der KI-Einsatz**
-        Um diesen Verfall zu verhindern, muss KI gezielt und wohlüberlegt in den sechs Phasen des Lernens eingesetzt werden [cite: 84, 671]:
-        * **⛔ KI-Freie Zonen:** Die Phasen **Probe** (erster eigener Lösungsversuch ohne Hilfe [cite: 88, 675]) und **Test** (ungestützte Leistungsüberprüfung [cite: 152, 739]) müssen KI-frei bleiben [cite: 85, 672]. Das Scheitern und Suchen ist hier der eigentliche Lernbeginn [cite: 89, 90, 676, 677].
-        * **🟡 Zonen für geführte KI:** In Phasen wie **Prime** (Vorwissen wecken [cite: 86, 190]), **Point** (sokratische Hinweise [cite: 92, 191]), **Attach** (Lösungsbeispiel zur rechten Zeit [cite: 95, 194]) und **Strengthen** (skalierte Übung & Feedback [cite: 98, 200]) kann KI effektiv unterstützen, solange sie niemals die fertige Lösung liefert [cite: 172, 191, 512, 513].
+        **Sechs Schritte als Planungshilfe**
+        Brcic und Frljic unterscheiden **Prime, Probe, Point, Attach, Strengthen und Test**. In ihrem Vorschlag bleiben der erste eigene Lösungsversuch (**Probe**) und die abschließende selbstständige Überprüfung (**Test**) ohne KI-Hilfe. In den übrigen Phasen kann gezielte Unterstützung etwa Vorwissen aktivieren, Hinweise oder Lösungsbeispiele geben und das Üben begleiten.
 
-        **Die universelle Leitregel für den Unterricht:**
-        > *"Wenn der Einsatz von KI dazu führt, dass sich eine Aufgabe mühelos anfühlt, ist sie an der falschen Stelle platziert."* [cite: 165, 752]
+        **Übertragung auf unsere Forschungswege**
+        SchülerInnen halten zunächst eine eigene Vermutung fest. Beim Untersuchen können sie Hilfen nutzen. Die abschließende Begründung und die Frage nach der noch fehlenden Evidenz bearbeiten sie anschließend selbst. So bleibt sichtbar, welche fachlichen Schritte sie nachvollzogen haben.
 
-        Mühelosigkeit ist ein Warnsignal [cite: 166, 753]. Bleiben die Lernenden durch interaktive Nutzung (z. B. als sokratischer Tutor) gezwungen, kognitiv mitzuarbeiten ("in the cognitive loop"), können die Risiken minimiert und der Kompetenzerwerb maßgeblich gefördert werden [cite: 524, 1111].
-
-        *(Basierend auf: Brcic & Frljic, 2026, "The Effortless Trap" [cite: 2, 3, 5, 6] & Cash et al., 2026, "Is AI making us stupid?" [cite: 437, 440, 442])*
+        Quelle zum Planungsmodell: Brcic, M. und Frljic, S. (2026), *The Effortless Trap: Productive Struggle, AI, and the Illusion of Learning*, Preprint. [arXiv:2606.26181](https://arxiv.org/abs/2606.26181).
 
     ---
 
-    ### Frühjahr 2026 — KI-Textzusammenfasser: Produktivitäts-Booster oder Lernfalle?
-    Generative KI-Tools, die lange Fachtexte auf Knopfdruck zusammenfassen, erfreuen sich enormer Beliebtheit. Ein aktueller Weckruf von Corbin & Walton (2025) warnt jedoch vor den tiefgreifenden Folgen dieses Werkzeugs beim Lesen und fordert eine kritische Auseinandersetzung mit dem Verlust der eigenständigen Textarbeit.
+    ### 2025 — KI-Textzusammenfassungen und eigenständiges Lesen
+    Corbin und Walton untersuchen in ihrer Literaturübersicht, welche Fragen KI-Zusammenfassungen für das akademische Lesen aufwerfen. Ihre Arbeit formuliert eine Forschungsagenda; sie belegt keinen zwangsläufigen Lernverlust bei jeder Nutzung einer Zusammenfassung. Quelle: *The missing story of GenAI summarisers: a critical research agenda*, **Higher Education Research & Development 44**, 1655–1668. [DOI:10.1080/07294360.2025.2486185](https://doi.org/10.1080/07294360.2025.2486185).
     
     ??? info "Mehr lesen"
-        **Das trügerische Versprechen:** Tools wie ChatGPT oder dedizierte PDF-Reader versprechen, stundenlanges Lesen überflüssig zu machen. Es werden leicht verdauliche Zusammenfassungen generiert, für die kein Vorwissen mehr nötig ist.
-        
-        **Eingriff in den Lernprozess:** Das Lesen komplexer Primärtexte ist nicht nur reiner Informationskonsum, sondern das Fundament für kritisches Denken und das Verstehen wissenschaftlicher Methodik. Nimmt die KI diese Hürden weg, entfällt das wichtige *Scaffolded Learning* (das schrittweise Erarbeiten von Komplexität).
-        
-        **Fazit für die Schule:** Dies ist ein exzellentes Praxisbeispiel für die **Mühelosigkeits-Falle**. Wenn eine KI den Text zusammenfasst, lagert der Lernende den entscheidenden kognitiven Schritt – das Bewerten und Strukturieren – vollständig an die Maschine aus. Solche Tools sollten daher erst *nach* der eigenen Auseinandersetzung mit dem Originaltext als Abgleich genutzt werden.
+        **Vorschlag für den Unterricht:** Zunächst markieren SchülerInnen selbst die Fragestellung, den Befund und die Grenzen eines kurzen Originaltexts. Danach vergleichen sie ihre Notizen mit einer KI-Zusammenfassung: Welche Einschränkung fehlt? Welche Aussage ist stärker formuliert als in der Quelle? Lassen sich alle Zahlen und Schlussfolgerungen im Original wiederfinden?
+
+        Diese Aufgabe nutzt die Zusammenfassung als Gegenstand der Prüfung. Ob ein bestimmter Einsatz das Lernen unterstützt, muss am angestrebten Lernziel und an der selbstständigen Leistung beurteilt werden.
 
     ---
 
-    ### 19.01.2026 — OECD: Generative KI wirkt nur mit klarer didaktischer Führung
-    Der *OECD Digital Education Outlook 2026* betont, dass generative KI im Lernen dann nützlich wird, wenn sie **didaktisch geführt und strukturiert** eingesetzt wird. Freies „Herumprobieren“ reicht nicht.
+    ### 19.01.2026 — OECD: Lernleistung mit und ohne KI unterscheiden
+    Der *OECD Digital Education Outlook 2026* unterscheidet zwischen besseren Arbeitsergebnissen mit KI und einem tatsächlichen Lernzuwachs. Der Bericht sieht Chancen bei einem gezielten didaktischen Einsatz und verweist zugleich auf Risiken, wenn Lernende die entscheidende Denkarbeit auslagern. [OECD-Bericht und Zusammenfassung](https://www.oecd.org/en/publications/oecd-digital-education-outlook-2026_062a7394-en.html).
 
     ??? info "Mehr lesen"
-        Das stützt sehr deutlich einen Ansatz wie diesen Onlinekurs: KI sollte in **klaren fachlichen Workflows** eingebettet sein. Für Chemie und Biologie heißt das: strukturierte Aufgaben, erkennbare Modelle, fachliche Reflexion und kritische Auswertung. 
+        Für diesen Kurs ergibt sich daraus eine konkrete Gestaltungsaufgabe: Forschungswege sollen zu eigenen Vermutungen, Beobachtungen und Begründungen führen. Ob dies gelingt, zeigen die Auswertungen der SchülerInnen; die Bereitstellung einer App allein belegt noch keinen Lernerfolg.
 
     ---
 
-    ### 2026 — UNESCO: Lehrkräfte brauchen definierte KI-Kompetenzen
-    UNESCO beschreibt im **AI Competency Framework for Teachers** 15 KI-Kompetenzen in fünf Bereichen (Grundlagenwissen, Pädagogik, Ethik, etc.).
+    ### 2024 — UNESCO: Ein Kompetenzrahmen für Lehrkräfte
+    Der **AI Competency Framework for Teachers** wurde 2024 veröffentlicht. Er beschreibt 15 Kompetenzen in fünf Bereichen: menschenorientierte Haltung, KI-Ethik, Grundlagen und Anwendungen, KI-Pädagogik sowie KI für die berufliche Weiterentwicklung. [UNESCO-Publikation](https://www.unesco.org/en/articles/ai-competency-framework-teachers).
 
     ??? info "Mehr lesen"
         Lehrkräfte sollen KI nicht nur bedienen können, sondern auch **fachlich einbetten, kritisch bewerten und verantwortungsvoll einsetzen**. 

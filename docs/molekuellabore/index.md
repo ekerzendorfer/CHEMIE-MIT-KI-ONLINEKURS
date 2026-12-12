@@ -1,104 +1,66 @@
-# Übersicht – Moleküllabore
+# Molekülwerkstatt – Strukturen lesen und untersuchen
 
-Moleküle sind mehr als Formeln auf Papier. Ihre räumliche Gestalt, ihre funktionellen Gruppen und ihre polaren oder unpolaren Bereiche bestimmen wesentlich, wie ein Stoff sich verhält: ob er wasserlöslich ist, welche Wechselwirkungen er eingehen kann und warum manche Moleküle deutlich reaktiver sind als andere.
+Warum siedet Ethanol so viel höher als Dimethylether? Wie kann ein Molekül polare Bindungen besitzen und dennoch keinen permanenten Gesamtdipol haben? Warum ist der Cyclohexanring räumlich gefaltet? Die **MOLEKÜLWERKSTATT** führt von solchen Fragen zu einer eigenen chemischen Erklärung.
 
-In diesem Kapitel geht es darum, Molekülstrukturen nicht nur anzusehen, sondern sie als **Baupläne von Stoffeigenschaften** zu verstehen.
+**[MOLEKÜLWERKSTATT öffnen](https://ekerzendorfer.github.io/MOLEKUELWERKSTATT/)** · [Zum Einstieg in Teil 3](../teil-3.md)
 
-## Worum geht es in diesem Kapitel?
+Die Werkstatt richtet sich vor allem an SchülerInnen der Sekundarstufe II. Sie stellt die Aufgabe, führt durch die Untersuchung und sammelt die eigenen Notizen. Für die Arbeit am Molekül öffnet sie passende Werkzeuge. Für einen ersten Durchgang genügt ein Forschungsweg; die weiteren Fälle und wissenschaftlichen Vertiefungen sind frei wählbar.
 
-Mit den Moleküllaboren sollen Schüler:innen lernen, aus Strukturinformationen begründete chemische Aussagen abzuleiten:
+## Drei Werkzeuge mit unterschiedlichen Aufgaben
 
-* Welche Bereiche eines Moleküls sind polar oder unpolar?
-* Warum sind manche Stoffe gut wasserlöslich, andere kaum?
-* Warum können Isomere trotz gleicher Summenformel sehr unterschiedliche Eigenschaften besitzen?
-* Welche Rolle spielen funktionelle Gruppen für Stoffeigenschaften und Reaktivität?
-* Warum ist ein Molekül kein starres Gebilde, sondern kann verschiedene räumliche Anordnungen einnehmen?
+| Werkzeug | Damit wird gearbeitet | Anleitung und Start |
+|---|---|---|
+| **MOLLAB PRO** | Moleküle in 2D zeichnen, externe 3D-Modelle laden, räumliche Strukturen vergleichen sowie Abstände und Winkel messen | [Anleitung](mol_lab_pro.md) · [Browser-App](https://ekerzendorfer.github.io/MOLLAB_PRO/) |
+| **MOL_LAB Didactic – Lernlabor** | Vorbereitete Molekülpaare und Referenzgeometrien untersuchen, funktionelle Gruppen erkennen, Stoffdaten und Modellwerte vergleichen | [Anleitung](mol_lab_didactic.md) · [Colab öffnen](https://colab.research.google.com/github/ekerzendorfer/MOL_LAB_DIDACTIC/blob/main/MOL_LAB_DIDACTIC_v0_4_2.ipynb) |
+| **MOL_LAB – Rechenlabor** | Geometrien mit Kraftfeldern optimieren, verschiedene lokale Konformationsminima suchen und Messungen bzw. weiterführende Rechnungen durchführen | [Anleitung](mol_lab_scientific.md) · [Colab öffnen](https://colab.research.google.com/github/ekerzendorfer/MOL_LAB/blob/main/MOL_LAB.ipynb) |
 
-Im Zentrum steht dabei nicht das Sammeln möglichst vieler Moleküldaten, sondern das **Vergleichen, Begründen und Modellieren**.
+Die Werkstatt kann den gewählten Stoff an MOLLAB PRO übergeben. Im Lernlabor führt die angezeigte Schrittfolge zum passenden Modul und Beispiel. Rechenergebnisse und eigene Notizen werden zwischen Werkstatt und Colab nicht automatisch übertragen: Halte die Werkstatt geöffnet und trage dort die für deine Frage wichtigen Beobachtungen ein.
 
-!!! note "Didaktischer Leitgedanke"
-MOL_LAB DIDACTIC soll nicht möglichst viele Moleküle zeigen, sondern Schüler:innen helfen, aus Molekülstruktur begründete chemische Aussagen abzuleiten.
+## So entsteht ein Forschungsprotokoll
 
-## MOL_LAB DIDACTIC
+1. **Vermuten:** Formuliere eine begründete Erwartung, bevor du die Erklärung ansiehst. Eine Strukturformel, ein Molekülbaukasten oder MOLLAB PRO helfen beim ersten Vergleich.
+2. **Untersuchen:** Öffne das vorgeschlagene Werkzeug und bearbeite die Beobachtungsaufträge. Notiere, was du siehst oder abliest. Trenne Beobachtung und Erklärung.
+3. **Deuten:** Verbinde die Beobachtungen mit deinem chemischen Wissen. Vergleiche anschließend deine Begründung mit der Erläuterung in der Werkstatt.
+4. **Sichern:** Fasse das Ergebnis zusammen und benenne eine Grenze deiner Aussage. Kopiere oder exportiere dein Protokoll als Markdown-Datei.
 
-Das erste Werkzeug in diesem Kapitel ist **MOL_LAB DIDACTIC**.
+Die Werkstatt speichert Notizen im verwendeten Browser. Der Export ist sinnvoll, wenn du an einem anderen Gerät weiterarbeiten oder dein Ergebnis abgeben möchtest. Der vorbereitete Protokolltext des Lernlabors kann beim Nachschlagen helfen; deine eigene Vermutung und Deutung hältst du in der Werkstatt fest.
 
-Es ist eine bewusst reduzierte, unterrichtsnahe Version eines Moleküllabors. Die App läuft in Google Colab und verwendet frei verfügbare chemoinformatische Werkzeuge wie RDKit und 3Dmol.js.
+## Neun Forschungswege
 
-MOL_LAB DIDACTIC unterstützt unter anderem:
+Die Fälle reichen von einfachen Struktur–Eigenschafts-Vergleichen bis zu Stereochemie und Wirkstoffen:
 
-* 2D- und 3D-Darstellung kleiner und mittelgroßer Moleküle
-* didaktische Polaritätsoberflächen
-* qualitative Einschätzungen zu Polarität und Wasserlöslichkeit
-* Vergleichspaare zu Polarität, Löslichkeit und Isomerie
-* Hinweise zu funktionellen Gruppen
-* qualitative Reaktivitäts-Hinweise
-* Konformer-Vergleiche
-* einen einfachen Schüler:innen-Protokolltext
+- Ethanol und Dimethylether;
+- Wasser und Schwefelwasserstoff;
+- Propanal und Aceton;
+- Molekülform und Dipole bei CO₂, Wasser, Ammoniak und Methan;
+- Cyclohexan und seine Ringformen;
+- D- und L-Alanin;
+- Maleinsäure und Fumarsäure;
+- Glucose, Anomerie und Mutarotation;
+- Wirkstoffstrukturen: Ibuprofen, Acetazolamid, Acetylsalicylsäure und Atorvastatin.
 
-Die App ist nicht als Moleküldatenbank gedacht. Die Stoffdaten werden dort eingesetzt, wo sie helfen, den Zusammenhang zwischen Molekülstruktur und Stoffeigenschaft zu verstehen.
+[Alle Forschungswege mit Direktlinks und Leitfragen](lernpfade.md)
 
-[Zur Seite „MOL_LAB DIDACTIC“](mol_lab_didactic.md)
+**Das Beispiel aus Teil 3:** [Cyclohexan – Sessel, Twist-Boat, Wanne und Halbsessel](cyclohexan.md). Die Anleitung begleitet die Untersuchung in der Werkstatt und im Lernlabor. Eine freie Minimasuche im Rechenlabor schließt bei Interesse an.
 
-## Lernpfade
+## Worauf beruht eine Aussage?
 
-Damit das Tool nicht nur zum freien Herumprobieren verwendet wird, gibt es geführte Lernpfade. Sie helfen dabei, die wichtigsten chemischen Ideen Schritt für Schritt zu entwickeln.
+| Grundlage | Beispiel | Was daraus folgt |
+|---|---|---|
+| **Regelbasierte Auswertung** | Funktionelle Gruppen erkennen; H-Brücken-Donoren und -Akzeptoren zählen | Die Struktur wird nach festgelegten Kriterien beschrieben. Ob ein bestimmter Kontakt tatsächlich entsteht, ist damit noch offen. |
+| **Klassische Modellrechnung** | Eine Geometrie im MMFF-Kraftfeld optimieren und ihre relative Potentialenergie auswerten | Das Ergebnis gilt für das verwendete Modell und die Eingaben. Es ist kein Messwert und keine KI-Strukturvorhersage. |
+| **Experimentelle Referenz** | Siedetemperatur, Löslichkeit oder optische Drehung aus einer angegebenen Quelle | Die Daten beziehen sich auf bestimmte Stoffformen und Messbedingungen. Sie werden mit der chemischen Erklärung verglichen. |
+| **KI-Vorhersage** | Eine Proteinstruktur oder mögliche Bindungslage eines Wirkstoffs vorschlagen | Dafür führen die weiteren Forschungswege in die GEN-/Proteinwerkstatt und ins COX-LAB. Die Vorhersage verlangt eine eigene Prüfung. |
 
-Vorgesehen sind zunächst fünf Lernpfade:
+Eine farbige Oberfläche allein liefert keine gemessene Polarität; eine einzelne Molekülgeometrie liefert keine Bindungsaffinität. Gerade an überschaubaren Molekülen lässt sich üben, welche Belege zu einer Aussage passen.
 
-1. **Polarität ist mehr als „O oder N im Molekül“**
-   Polare Bindungen, Molekülform, Wasserstoffbrücken und unpolare Molekülteile unterscheiden.
+## Weiter zu Proteinen und Wirkstoffen
 
-2. **Gleiche Summenformel, andere Eigenschaften**
-   Isomerie als Ursache deutlich unterschiedlicher Stoffeigenschaften verstehen.
+Der Weg **MW-027** bereitet die Untersuchung von Protein-Ligand-Komplexen vor. Mit Ibuprofen geht es weiter zum [COX-LAB](../proteinfaltung/cox-labor.md), mit Acetazolamid zur [GEN-/Proteinwerkstatt](../proteinfaltung/gen-proteinwerkstatt.md). Der [TC5b/W6G-Forschungsweg](../proteinfaltung/tc5b-w6g.md) greift die Frage auf, wie eine Aminosäuresequenz mit einer räumlichen Proteinstruktur zusammenhängt.
 
-3. **Funktionelle Gruppen und Reaktivität**
-   Funktionelle Gruppen als Zentren typischer Reaktionsmöglichkeiten erkennen.
+## Materialien und Quellen
 
-4. **Moleküle sind beweglich – Konformere**
-   Moleküle als bewegliche Systeme mit verschiedenen räumlichen Anordnungen betrachten.
-
-5. **Alltagsstoffe, Wirkstoffe und Biomoleküle**
-   Struktur–Eigenschaft-Denken auf bekannte Moleküle anwenden.
-
-[Zu den Lernpfaden](lernpfade.md)
-
-## Für wen ist dieses Kapitel gedacht?
-
-Das Kapitel richtet sich vor allem an:
-
-* Schüler:innen der Sekundarstufe II
-* Lehrkräfte, die Molekülstruktur und Stoffeigenschaften anschaulich verbinden möchten
-* Kurse mit organischer Chemie, Biochemie oder Struktur–Eigenschafts-Beziehungen
-* Fortbildungen zum Einsatz digitaler und KI-unterstützter Werkzeuge im Chemieunterricht
-
-Ein Teil der Inhalte ist auch für besonders interessierte Schüler:innen der Sekundarstufe I geeignet. Die meisten Lernpfade sind jedoch auf die Sekundarstufe II ausgerichtet.
-
-## Was soll bewusst nicht passieren?
-
-Die Moleküllabore sollen nicht dazu verleiten, wahllos Moleküle anzuklicken und nur die 3D-Modelle zu betrachten. Entscheidend ist immer die Frage:
-
-> Was kann ich aus der Struktur über die Eigenschaften oder die Reaktivität des Stoffes ableiten?
-
-Die Lernpfade geben dafür eine Reihenfolge vor. Sie können im Unterricht vollständig bearbeitet oder gezielt für einzelne Themen ausgewählt werden.
-
-## Abgrenzung: MOL_LAB DIDACTIC und MOL_LAB scientific
-
-MOL_LAB DIDACTIC ist die unterrichtsnahe Einstiegs- und Arbeitsversion. Sie konzentriert sich auf robuste, gut erklärbare Modelle und auf kuratierte Beispiele.
-
-Die spätere Version **MOL_LAB scientific** wird stärker auf vertiefende Berechnungen und genauere Modellierungen ausgerichtet sein, etwa auf quantenchemische Methoden, ESP-Oberflächen und komplexere Moleküle.
-
-[MOL_LAB scientific – Vorschau](mol_lab_scientific.md)
-
-## Empfohlener Einstieg
-
-Für den ersten Einsatz empfiehlt sich folgende Reihenfolge:
-
-1. **MOL_LAB DIDACTIC öffnen**
-2. **Alle Zellen im Colab-Notebook ausführen**
-3. Mit dem Lernpfad **„Polarität ist mehr als O oder N im Molekül“** beginnen
-4. Die Beobachtungen im Schüler:innen-Protokolltext sammeln
-5. Im Unterrichtsgespräch aus den Beobachtungen begründete Aussagen formulieren
-
-!!! tip "Unterrichtsprinzip"
-Nicht die App erklärt Chemie. Die App liefert strukturierte Beobachtungsanlässe. Die chemische Deutung entsteht durch gezielte Fragen, Vergleiche und gemeinsame Auswertung.
+- [MOLEKÜLWERKSTATT: Forschungswege und Aufgaben](https://github.com/ekerzendorfer/MOLEKUELWERKSTATT/blob/main/data/learning_paths.json)
+- [MOLLAB PRO: Funktionen und Modellgrenzen](https://github.com/ekerzendorfer/MOLLAB_PRO/blob/main/README.md)
+- [MOL_LAB DIDACTIC: Beispiele und wissenschaftliche Einordnung](https://github.com/ekerzendorfer/MOL_LAB_DIDACTIC/blob/main/README.md)
+- [MOL_LAB: Geometrie, Kraftfelder und Konformersuche](https://github.com/ekerzendorfer/MOL_LAB/blob/main/README.md)

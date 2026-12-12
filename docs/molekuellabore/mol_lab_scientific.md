@@ -1,76 +1,43 @@
-# MOL_LAB scientific
+# MOL_LAB – Rechenlabor
 
-Neben **MOL_LAB DIDACTIC** gibt es bereits die weiterführende Version **MOL_LAB scientific**:
+**[MOL_LAB in Colab öffnen](https://colab.research.google.com/github/ekerzendorfer/MOL_LAB/blob/main/MOL_LAB.ipynb)** · [Zur Molekülwerkstatt](index.md)
 
-[**MOL_LAB scientific öffnen**](https://ekerzendorfer.github.io/MOL_LAB/)
+Im Rechenlabor lässt sich untersuchen, wie ein gewähltes Berechnungsverfahren eine Molekülgeometrie verändert. Es ergänzt die vorbereiteten Vergleiche im [Lernlabor](mol_lab_didactic.md) um eigene Optimierungen, Konformersuchen und Geometriemessungen. In älteren Kursmaterialien wurde es als „MOL_LAB scientific“ bezeichnet.
 
-Während MOL_LAB DIDACTIC bewusst als reduzierte, unterrichtsnahe Version für Struktur–Eigenschafts-Beziehungen konzipiert ist, geht MOL_LAB scientific deutlich tiefer in Richtung molekularer Modellierung und Vergleich verschiedener Optimierungsmethoden.
+## Start und erste Rechnung
 
-## Unterschied zu MOL_LAB DIDACTIC
+1. Öffne das Colab-Notebook. Im Startbereich kannst du einen SMILES und Molekülnamen vorgeben oder das vorbereitete Beispiel verwenden.
+2. Führe die Zelle **START MOL_LAB** aus und warte, bis die Oberfläche erscheint. Folge gegebenenfalls den Anmelde- und Laufzeithinweisen von Colab.
+3. Erzeuge zunächst eine 2D-Darstellung, dann ein **3D-Modell**. Prüfe, ob die eingegebene Struktur stimmt.
+4. Optimiere mit **MMFF/UFF**. Vergleiche die Geometrie vor und nach der Rechnung und halte Methode sowie Bedingungen fest.
+5. Nutze die Konformersuche oder das Panel **Geometrie messen**, wenn die Fragestellung dies erfordert.
 
-**MOL_LAB DIDACTIC** ist für den direkten Einsatz im Unterricht gedacht. Es arbeitet mit kuratierten Beispielen, einfachen qualitativen Deutungen und geführten Lernpfaden.
+Kraftfelder beschreiben die Energie näherungsweise über Beiträge etwa für Bindungen, Winkel und Torsionen. Eine Minimierung sucht eine günstigere Geometrie innerhalb dieses Modells. Sie ist keine KI-Vorhersage und liefert nicht automatisch die Struktur in einer bestimmten Lösung oder Proteinbindungstasche.
 
-Im Mittelpunkt stehen:
+## Konformersuche: unterschiedliche lokale Minima
 
-* 2D- und 3D-Darstellung kleiner und mittelgroßer Moleküle
-* Polarität und Wasserlöslichkeit
-* Isomerie
-* funktionelle Gruppen
-* qualitative Reaktivitäts-Hinweise
-* Konformere
-* einfache Schüler:innen-Protokolltexte
+MOL_LAB erzeugt mehrere Startgeometrien, minimiert sie und vergleicht die erhaltenen Strukturen. Angezeigt werden höchstens zehn geometrisch unterschiedliche lokale Minima. Zahl der Startgeometrien, Energiefenster und Auswahlmodus lassen sich verändern.
 
-**MOL_LAB scientific** richtet sich stärker an vertiefendes Arbeiten. Es ermöglicht genauere Betrachtungen der 3D-Geometrie und den Vergleich unterschiedlicher Optimierungsverfahren.
+Ein größeres Energiefenster kann weitere bereits gefundene Minima einschließen. Es erzeugt keine beliebigen ungünstigen Drehstellungen und ersetzt keine Suche nach Übergangszuständen. Auch die gefundenen Minima sind eine Stichprobe; ihre Anzahl ist keine vollständige Zählung aller möglichen Konformationen.
 
-Im Mittelpunkt stehen hier eher:
+**Beispiel Cyclohexan:** Sessel und Twist-Boat können als Minima auftreten; zwei räumlich unterschiedliche Twist-Boat-Formen können dieselbe Energie besitzen. Wanne und Halbsessel gehören zum gezielten Referenzvergleich in DIDACTIC und werden von einer freien Minimasuche nicht als stabile Formen ausgegeben.
 
-* 3D-Geometrie von Molekülen
-* Vergleich verschiedener Optimierungsmethoden
-* MMFF-Optimierung
-* xTB-Optimierung
-* genauere Betrachtung von Konformeren
-* Unterschiede zwischen berechneten Molekülgeometrien
-* Vorbereitung vertiefender Fragestellungen zu Molekülstruktur und Eigenschaften
+[Vorbereitetes Cyclohexan-Notebook öffnen](https://colab.research.google.com/github/ekerzendorfer/MOL_LAB/blob/main/MOL_LAB_MW024.ipynb) · [Geführte Cyclohexan-Aufgabe](cyclohexan.md)
 
-## Wofür eignet sich MOL_LAB scientific?
+## Geometrie messen
 
-MOL_LAB scientific eignet sich vor allem für Situationen, in denen die didaktisch vereinfachte Betrachtung nicht mehr ausreicht.
+Im Messpanel werden die Atome über nummerierte Auswahllisten festgelegt. Zwei Atome bestimmen einen Abstand, drei aufeinanderfolgende gebundene Atome einen Bindungswinkel und vier einen Torsionswinkel. Ein eigenes 3D-Fenster markiert die Auswahl. Als Quelle kann das aktuelle Modell oder ein bereits berechneter Konformer dienen.
 
-Mögliche Einsatzbereiche:
+Ein sinnvoller Auftrag lautet beispielsweise: Vergleiche bei Butan die zentrale Torsion in anti- und gauche-Anordnung. Begründe den geometrischen Unterschied, bevor du die Energiewerte heranziehst.
 
-* vertiefender Chemieunterricht in der Sekundarstufe II
-* Wahlpflicht- oder Schwerpunktkurse
-* Facharbeiten und vorwissenschaftliche Arbeiten
-* Lehrer:innenfortbildungen
-* Vergleich einfacher und genauerer Molekülmodelle
-* Einstieg in moderne molekulare Modellierung
-* Vorbereitung auf weiterführende Themen wie Moleküldesign oder Protein-Ligand-Wechselwirkungen
+## Freiwillige Vertiefung
 
-## Warum zwei Versionen?
+Mit **xTB-GFN2** steht ein weiteres, näherungsweise quantenchemisches Verfahren zur Verfügung. Ein Methodenvergleich kann zeigen, ob und wie sich Geometrien verändern. Eine aufwendigere Rechnung ist nicht allein deshalb für jede Frage zutreffender: Modellannahmen, Ladung, Stoffform und Umgebung müssen zur Untersuchung passen.
 
-Die Trennung ist bewusst gewählt.
+Energien verschiedener Moleküle oder verschiedener Methoden lassen sich nicht ohne gemeinsame Bezugsdefinition unmittelbar gegeneinander ausspielen. Relative Kraftfeldenergien sind zudem keine experimentellen freien Energien, Konformeranteile oder nachgewiesenen Aktivierungsbarrieren.
 
-MOL_LAB DIDACTIC soll übersichtlich bleiben. Es soll Schüler:innen nicht mit zu vielen Optionen überfordern, sondern gezielt beim chemischen Begründen helfen.
+## Ergebnis sichern
 
-MOL_LAB scientific darf komplexer sein. Dort können fortgeschrittene Nutzer:innen untersuchen, wie sich verschiedene Optimierungsmethoden auf die berechnete Molekülgeometrie auswirken und wo einfache Modelle an Grenzen stoßen.
+Notiere Molekül, Methode, untersuchte Geometrien und die Aussage, die dein Vergleich tatsächlich stützt. Übernimm die wesentlichen Befunde in das eigene Protokoll der Werkstatt. Für Abbildungen kann bei Problemen mit dem PNG-Export ein **3D-HTML-Export** geöffnet und anschließend aufgenommen werden.
 
-!!! note "Didaktische Einordnung"
-MOL_LAB DIDACTIC ist die geführte Unterrichtsversion.
-MOL_LAB scientific ist die vertiefende Modellierungsumgebung.
-
-## Typische Fragestellungen
-
-Mit MOL_LAB scientific lassen sich zum Beispiel Fragen untersuchen wie:
-
-* Wie verändert sich die 3D-Geometrie eines Moleküls nach unterschiedlichen Optimierungen?
-* Wo unterscheiden sich einfache Kraftfeldmodelle und xTB-Berechnungen?
-* Welche Konformere sind energetisch günstiger?
-* Wie stark verändert sich eine Molekülstruktur durch eine genauere Optimierung?
-* Wann reicht ein einfaches Modell für den Unterricht aus, und wann braucht man eine genauere Methode?
-
-## Aktueller Status
-
-MOL_LAB scientific ist bereits online verfügbar und kann über den Link oben geöffnet werden.
-
-Die App wird zu einem späteren Zeitpunkt noch einmal durchgesehen und überarbeitet. Im Begleitkurs liegt der Schwerpunkt zunächst auf MOL_LAB DIDACTIC und den dazugehörigen Lernpfaden. MOL_LAB scientific bleibt als vertiefende Ergänzung verfügbar.
-
+**Quelle:** [MOL_LAB-Dokumentation](https://github.com/ekerzendorfer/MOL_LAB/blob/main/README.md), insbesondere Konformersuche, Geometriemessung und Grenzen der freien Minimasuche.
