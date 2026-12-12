@@ -1,0 +1,2656 @@
+<!DOCTYPE html><html lang="de" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Interaktive Materialien für den Chemieunterricht">
+      
+      
+      
+      
+        <link rel="prev" href="../">
+      
+      
+        <link rel="next" href="../tc5b-w6g/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>GEN-PROTEINWERKSTATT / GPL - CHEMIE mit KI - Onlinekurs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="deep-orange">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#gen-proteinwerkstatt-code-struktur-und-funktion" class="md-skip">
+          Zum Inhalt
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Kopfzeile">
+    <a href="../.." title="CHEMIE mit KI - Onlinekurs" class="md-header__button md-logo" aria-label="CHEMIE mit KI - Onlinekurs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            CHEMIE mit KI - Onlinekurs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              GEN-PROTEINWERKSTATT / GPL
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Suche" placeholder="Suche" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Suche">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Zurücksetzen" aria-label="Zurücksetzen" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Suche wird initialisiert
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="CHEMIE mit KI - Onlinekurs" class="md-nav__button md-logo" aria-label="CHEMIE mit KI - Onlinekurs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
+
+    </a>
+    CHEMIE mit KI - Onlinekurs
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix="">
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Startseite - Linkhub - Kompass
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../teil-3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Teil 3 – Vom Messen zum Modellieren
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../aktuell/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NAWI - KI aktuell 🚀
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../ki-assistenten/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kapitel 1 - KI-Assistenten und Agenten
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Kapitel 1 - KI-Assistenten und Agenten
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2">
+        
+          
+          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Grundlagen und Praxis
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Grundlagen und Praxis
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ki-assistenten/assistenten-erstellen/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Eigene KI-Assistenten erstellen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ki-assistenten/gems/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Custom GPTs und Gems
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_3">
+        
+          
+          <label class="md-nav__link" for="__nav_4_3" id="__nav_4_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chat, Assistent oder Agent?
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Chat, Assistent oder Agent?
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ki-assistenten/chat-assistent-agent/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Grundidee und Einordnung
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ki-assistenten/elektronegativitaet-bindungspolaritaet/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Praxisbeispiel Elektronegativität
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_4">
+        
+          
+          <label class="md-nav__link" for="__nav_4_4" id="__nav_4_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Weitere Werkzeuge
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Weitere Werkzeuge
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ki-assistenten/notebooklm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Gemini Notebook im NaWi-Alltag
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ki-assistenten/prompten-roka/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Prompten lernen mit ROKA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../kapitel2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kapitel 2 - Die Basis-Tools
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../kapitel3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kapitel 3 - App in der Freistunde
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7">
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kapitel 4 - Analytische und Physikalische Chemie
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Kapitel 4 - Analytische und Physikalische Chemie
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../analytik/digitales-analytiklabor/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Digitales Analytiklabor – vernetzte Analysewege
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../analytik/gc-lab/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GC-LAB – Virtueller Gaschromatograph
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../analytik/struktur-lab/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    STRUKTUR-LAB – Spektren &amp; Strukturaufklärung
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../analytik/titrationstool/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TITRATIONS - TOOL
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_5">
+        
+          
+          <label class="md-nav__link" for="__nav_7_5" id="__nav_7_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SÄUREN_LAB – Säuren in Lebensmitteln
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    SÄUREN_LAB – Säuren in Lebensmitteln
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../analytik/saeuren-lab/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Überblick
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../analytik/saeuren-lab-schuelerinnen/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kurzanleitung für SchülerInnen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../analytik/saeuren-lab-lehrerinnen/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hinweise für LehrerInnen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../analytik/Ionenfischen/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IONENFISCHEN virtuell
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_7">
+        
+          
+          <label class="md-nav__link" for="__nav_7_7" id="__nav_7_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SpektralLab – Virtuelles Photometer
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    SpektralLab – Virtuelles Photometer
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../analytik/virtuelles-photometer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Überblick
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../analytik/photometrie-grundlagen/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Grundlagen der Photometrie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../analytik/photometer-geraeteschema/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Das schematische Photometer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../analytik/photometrie-spektren/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Spektren aufnehmen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../analytik/photometrie-eichkurven/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Eichkurven und unbekannte Proben
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../analytik/photometrie-fehlerkultur/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Messrealismus und Fehlerkultur
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../analytik/photometrie-gleichgewicht/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    pH-abhängige Spektren
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_7_8">
+        
+          
+          <label class="md-nav__link" for="__nav_7_7_8" id="__nav_7_7_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Photometrische Kinetik
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_7_7_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_7_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Photometrische Kinetik
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../analytik/photometrie-kinetik/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Überblick
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_7_8_2">
+        
+          
+          <label class="md-nav__link" for="__nav_7_7_8_2" id="__nav_7_7_8_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    KINETIK-LAB – Best-Practice-Beispiel
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_7_7_8_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_7_8_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    KINETIK-LAB – Best-Practice-Beispiel
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../analytik/kinetik-lab/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Überblick und Konzept
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../analytik/kinetik-lab-schuelerinnen/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kurzanleitung für SchülerInnen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../analytik/kinetik-lab-lehrerinnen/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Anleitung für LehrerInnen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../analytik/photometrie-aufgaben-protokoll/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Aufgaben und Protokoll
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../analytik/photometrie-datenexport/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Datenexport und Weiterverarbeitung
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../analytik/photometrie-quellen-modellgrenzen/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quellen und Modellgrenzen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../molekuellabore/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kapitel 5 - Molekülwerkstatt
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_8" id="__nav_8_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Kapitel 5 - Molekülwerkstatt
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../molekuellabore/lernpfade/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Forschungswege und Aufgaben
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../molekuellabore/cyclohexan/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cyclohexan – Artikelbeispiel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../molekuellabore/mol_lab_pro/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MOLLAB PRO – Strukturansichten
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../molekuellabore/mol_lab_didactic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MOL_LAB Didactic – Lernlabor
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../molekuellabore/mol_lab_scientific/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MOL_LAB – Rechenlabor
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" checked="">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kapitel 6 - Proteine und Wirkstoffdocking
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_9" id="__nav_9_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Kapitel 6 - Proteine und Wirkstoffdocking
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GEN-PROTEINWERKSTATT / GPL
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GEN-PROTEINWERKSTATT / GPL
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Inhaltsverzeichnis">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Inhaltsverzeichnis
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#welches-werkzeug-ubernimmt-welche-aufgabe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Welches Werkzeug übernimmt welche Aufgabe?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vier-forschungswege" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Vier Forschungswege
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Vier Forschungswege">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-vom-codon-zur-peptidkette-tc5bw6g" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Vom Codon zur Peptidkette: TC5b/W6G
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-wie-bindet-ein-hemmstoff-carboanhydrase-und-acetazolamid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Wie bindet ein Hemmstoff? Carboanhydrase und Acetazolamid
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-was-verandert-eine-mutation-h94n" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Was verändert eine Mutation? H94N
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-wie-wird-aus-grun-blau-fluoreszenz-und-crispr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Wie wird aus Grün Blau? Fluoreszenz und CRISPR
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ein-forschungsprotokoll-fuhren" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ein Forschungsprotokoll führen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#freiwillige-vertiefung-eine-eigene-sequenz-untersuchen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Freiwillige Vertiefung: eine eigene Sequenz untersuchen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#quellen-und-anschlussmoglichkeiten" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Quellen und Anschlussmöglichkeiten
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tc5b-w6g/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TC5b/W6G – Artikelbeispiel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cox-labor/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    COX-LABOR – Wirkstoffdocking
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../KI_Strukturmodelllabor/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Weitere Beispiele im KI-Strukturmodell-Labor
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../viewer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Viewer für Strukturdateien
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Inhaltsverzeichnis">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Inhaltsverzeichnis
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#welches-werkzeug-ubernimmt-welche-aufgabe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Welches Werkzeug übernimmt welche Aufgabe?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vier-forschungswege" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Vier Forschungswege
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Vier Forschungswege">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-vom-codon-zur-peptidkette-tc5bw6g" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Vom Codon zur Peptidkette: TC5b/W6G
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-wie-bindet-ein-hemmstoff-carboanhydrase-und-acetazolamid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Wie bindet ein Hemmstoff? Carboanhydrase und Acetazolamid
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-was-verandert-eine-mutation-h94n" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Was verändert eine Mutation? H94N
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-wie-wird-aus-grun-blau-fluoreszenz-und-crispr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Wie wird aus Grün Blau? Fluoreszenz und CRISPR
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ein-forschungsprotokoll-fuhren" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ein Forschungsprotokoll führen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#freiwillige-vertiefung-eine-eigene-sequenz-untersuchen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Freiwillige Vertiefung: eine eigene Sequenz untersuchen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#quellen-und-anschlussmoglichkeiten" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Quellen und Anschlussmöglichkeiten
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="Navigation">
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../.." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Startseite - Linkhub - Kompass
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Kapitel 6 - Proteine und Wirkstoffdocking
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="gen-proteinwerkstatt-code-struktur-und-funktion">GEN-PROTEINWERKSTATT – Code, Struktur und Funktion</h1>
+<p>Ein Basenaustausch lässt sich in einer Sequenz leicht markieren. Welche Folgen er für ein Protein hat, ist eine andere Frage. In der GEN-PROTEINWERKSTATT untersuchen SchülerInnen, was aus dem genetischen Code folgt, was Strukturmodelle vorhersagen und was experimentell untersucht wurde.</p>
+<p>Der gemeinsame Einstieg trägt in der App den Namen <strong>GEN-PROTEINLABOR · GPL</strong>. Von dort führen vier Forschungswege in die passenden Werkzeuge.</p>
+<p><a class="md-button md-button--primary" href="https://ekerzendorfer.github.io/GENLAB/previews/gpl-v0.1g/index.html">GPL öffnen</a>
+<a class="md-button" href="../tc5b-w6g/">Mit TC5b/W6G beginnen</a></p>
+<h2 id="welches-werkzeug-ubernimmt-welche-aufgabe">Welches Werkzeug übernimmt welche Aufgabe?</h2>
+<table>
+<thead>
+<tr>
+<th>Zugang</th>
+<th>Aufgabe</th>
+<th>Was dabei zu beachten ist</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>GPL</strong></td>
+<td>Eine Frage auswählen und dem zugehörigen Forschungsweg folgen</td>
+<td>Der Einstieg verbindet die Werkzeuge und die vorbereiteten Materialien.</td>
+</tr>
+<tr>
+<td><strong>GENLAB</strong></td>
+<td>Codons und Aminosäurefolge untersuchen, kurze Peptide chemisch darstellen, Sequenzen verändern und Strukturmodelle vergleichen</td>
+<td>Die Übersetzung folgt dem genetischen Standardcode. Eine eingegebene Sequenz wird im Browser nicht automatisch durch KI gefaltet.</td>
+</tr>
+<tr>
+<td><strong>PROTEINLABOR</strong></td>
+<td>Experimentelle Protein-Ligand-Strukturen und das Mutationsbeispiel H94N untersuchen</td>
+<td>Dargestellte Bindungskontakte und Rückgratähnlichkeit müssen von Messungen zur Aktivität oder Bindungsstärke unterschieden werden.</td>
+</tr>
+</tbody>
+</table>
+<p>Die vorbereiteten KI-Modelle und ihre Auswertung stehen für den TC5b-Weg bereits bereit. Eigene Strukturvorhersagen entstehen in einem externen ColabFold-Lauf und werden anschließend in GENLAB geöffnet. Die freie Sequenzarbeit ist eine freiwillige Vertiefung.</p>
+<h2 id="vier-forschungswege">Vier Forschungswege</h2>
+<h3 id="1-vom-codon-zur-peptidkette-tc5bw6g">1. Vom Codon zur Peptidkette: TC5b/W6G</h3>
+<p><strong>Leitfrage:</strong> Was kann ein einzelner Basenaustausch bewirken – und welche Aussage lässt sich tatsächlich belegen?</p>
+<p>TC5b, auch Trp-cage genannt, ist ein gezielt entworfenes Miniprotein mit 20 Aminosäuren. Seine Größe erlaubt es, Basenfolge, Aminosäurefolge und räumliche Struktur überschaubar miteinander zu verbinden. Für die Ausgangsform stehen eine experimentelle NMR-Referenz und ein KI-Modell bereit; für die Variante W6G wird ein zweites KI-Modell untersucht.[1]</p>
+<p>Die fünf Stationen führen vom Übersetzen über den Vergleich mit dem Experiment zur eigenen Vermutung, zum Modellvergleich und zur Begründung. <strong>Für diesen Weg ist kein eigener ColabFold-Lauf erforderlich.</strong></p>
+<p><a href="../tc5b-w6g/">Zur Kursanleitung TC5b/W6G</a> · <a href="https://ekerzendorfer.github.io/GENLAB/versions/v0.2a.7-d1/index.html?example=tc5b#tc5bGuide">Forschungsweg direkt starten</a></p>
+<h3 id="2-wie-bindet-ein-hemmstoff-carboanhydrase-und-acetazolamid">2. Wie bindet ein Hemmstoff? Carboanhydrase und Acetazolamid</h3>
+<p><strong>Leitfrage:</strong> Welche chemischen Gruppen des Wirkstoffs und seiner Umgebung sind für die Bindung interessant?</p>
+<p>Im PROTEINLABOR wird der experimentell bestimmte Komplex der menschlichen Carboanhydrase II mit Acetazolamid untersucht: <strong>PDB 3HS4</strong>. Die Lernenden orientieren sich im Protein, betrachten die Bindungstasche und beziehen das Zinkion in ihre Deutung ein. Eine beobachtete räumliche Nachbarschaft ist dabei zunächst ein Strukturbefund. Eine Aussage über die Stärke der Hemmung benötigt zusätzlich passende Messdaten.[2]</p>
+<p>Als Vorbereitung bietet sich der Wirkstoffweg <strong>MW-027</strong> in der <a href="../../molekuellabore/lernpfade/">Molekülwerkstatt</a> an. Dort lässt sich Acetazolamid zunächst als einzelnes Molekül betrachten.</p>
+<p><a href="https://ekerzendorfer.github.io/GENLAB/previews/gpl-v0.1g/index.html#weg-2">Forschungsweg 2 im GPL öffnen</a></p>
+<h3 id="3-was-verandert-eine-mutation-h94n">3. Was verändert eine Mutation? H94N</h3>
+<p><strong>Leitfrage:</strong> Reicht ein ähnliches Proteinrückgrat für die Aussage „gleiche Funktion“?</p>
+<p>Hier werden die experimentellen Strukturen <strong>3HS4 und 2H4N</strong> verglichen. An Position 94 steht in der Variante Asparagin anstelle von Histidin. Die Untersuchung beginnt in der lokalen Umgebung des Zinkions und erweitert sich dann auf das gesamte Rückgrat. So lässt sich prüfen, ob eine geringe globale Strukturabweichung lokale chemische Unterschiede verdecken kann.[2, 3]</p>
+<p>Die beiden Strukturen stammen aus Experimenten. Sie werden nicht durch das Eingeben einer Mutation im Browser erzeugt. Auch lassen sich Unterschiede zwischen zwei experimentellen Strukturen nicht ohne Prüfung der Versuchsbedingungen ausschließlich der Mutation zuschreiben.</p>
+<p><a href="https://ekerzendorfer.github.io/GENLAB/previews/gpl-v0.1g/index.html#weg-3">Forschungsweg 3 im GPL öffnen</a></p>
+<h3 id="4-wie-wird-aus-grun-blau-fluoreszenz-und-crispr">4. Wie wird aus Grün Blau? Fluoreszenz und CRISPR</h3>
+<p><strong>Leitfrage:</strong> Wie kann eine Änderung der Basenfolge mit einem sichtbaren Fluoreszenzsignal zusammenhängen?</p>
+<p>Der vierte Forschungsweg verbindet eine editierte DNA-Sequenz mit der Aminosäureänderung und dem Fluoreszenzbeispiel. Entscheidend ist auch hier die Zuordnung der Aussage: Die Übersetzung folgt dem Code; ein Strukturmodell kann die räumliche Umgebung veranschaulichen; die beobachtete Fluoreszenz verlangt einen experimentellen Nachweis. Die Darstellung eines CRISPR-Eingriffs in der Lernumgebung ist noch kein durchgeführtes Geneditierungsexperiment.[4]</p>
+<p><a href="https://ekerzendorfer.github.io/GENLAB/previews/gpl-v0.1g/index.html#weg-4">Forschungsweg 4 im GPL öffnen</a></p>
+<h2 id="ein-forschungsprotokoll-fuhren">Ein Forschungsprotokoll führen</h2>
+<p>Zu jedem Weg gehören eigene Notizen. Eine hilfreiche Gliederung ist:</p>
+<ol>
+<li><strong>Vermutung:</strong> Welche Änderung oder Wechselwirkung erwarte ich, und warum?</li>
+<li><strong>Beobachtung:</strong> Welche Sequenzen, Strukturen oder Messdaten habe ich tatsächlich verglichen?</li>
+<li><strong>Deutung:</strong> Welche chemischen Eigenschaften helfen, den Befund zu erklären?</li>
+<li><strong>Aussagegrenze:</strong> Welche Schlussfolgerung ist noch nicht belegt? Welche Messung könnte sie prüfen?</li>
+</ol>
+<p>Bei einer Strukturabbildung sollten die Datenquelle, die dargestellte Kette und gegebenenfalls die Modellnummer mitgesichert werden. Ein Screenshot allein hält diese Informationen nicht zuverlässig fest.</p>
+<h2 id="freiwillige-vertiefung-eine-eigene-sequenz-untersuchen">Freiwillige Vertiefung: eine eigene Sequenz untersuchen</h2>
+<p><a class="md-button" href="https://ekerzendorfer.github.io/GENLAB/versions/v0.2a.7-d1/index.html?mode=workflow">Freien Durchlauf in GENLAB öffnen</a></p>
+<p>Der freie Durchlauf führt von einer eigenen DNA-, mRNA- oder Proteinsequenz zu einem extern berechneten Modell. Anschließend kann eine passende experimentelle Struktur ergänzt oder eine Variante berechnet und verglichen werden.</p>
+<ol>
+<li>Ausgangsfolge <strong>A</strong> eingeben oder als FASTA übernehmen. Bei einer Nukleotidfolge Eingabetyp, Leserahmen und Übersetzung prüfen.</li>
+<li>Die Proteinsequenz in das aus dem GPL verlinkte <strong>Fold-Notebook</strong> übernehmen. Ein Klick auf den Notebook-Link überträgt die Sequenz nicht automatisch.</li>
+<li>Den externen Lauf durchführen und die Ergebnisdatei im Format <strong><code>.gpl.json</code></strong> wieder in GENLAB öffnen. Die Zuordnung zur tatsächlich berechneten Sequenz prüfen.</li>
+<li>Bei Bedarf eine experimentelle PDB-Kette ergänzen. Gleiche Namen genügen nicht: Sequenz, betrachteter Abschnitt und Kette müssen zum Vergleich passen.</li>
+<li>Für die Variante <strong>B</strong> eine Änderung begründen, erneut berechnen und anschließend die beiden Modelle vergleichen. Die Sequenzänderung allein erzeugt noch keine neue Struktur.</li>
+</ol>
+<p>Der eigene Colab-Lauf setzt eine nutzbare Colab-Sitzung und verfügbare Rechenressourcen voraus. Für die vorbereiteten Forschungswege ist das nicht erforderlich. <strong>„Pause &amp; Fortsetzen“</strong> ermöglicht es im freien GENLAB, einen Arbeitsstand für die Weiterarbeit zu sichern.[4]</p>
+<h2 id="quellen-und-anschlussmoglichkeiten">Quellen und Anschlussmöglichkeiten</h2>
+<ol>
+<li>Neidigh, J. W., Fesinmeyer, R. M. &amp; Andersen, N. H. (2002): <em>Designing a 20-residue protein.</em> Nature Structural Biology 9, 425–430. <a href="https://doi.org/10.1038/nsb798">DOI</a> · <a href="https://www.rcsb.org/structure/1L2Y">PDB 1L2Y</a>.</li>
+<li><a href="https://www.rcsb.org/structure/3HS4">RCSB PDB 3HS4: Human carbonic anhydrase II complexed with acetazolamide</a>, mit experimenteller Methode, Liganden und Primärpublikation.</li>
+<li><a href="https://www.rcsb.org/structure/2H4N">RCSB PDB 2H4N: H94N carbonic anhydrase II complexed with acetazolamide</a>, mit experimenteller Methode und Primärpublikation.</li>
+<li>Eigene Lernmaterialien: <a href="https://github.com/ekerzendorfer/GENLAB/blob/961d9a527c74e8d4165d00126757917279cdc99b/previews/gpl-v0.1g/index.html">GPL-Einstieg und Forschungswege</a>, <a href="https://github.com/ekerzendorfer/GENLAB/blob/961d9a527c74e8d4165d00126757917279cdc99b/README.md">GENLAB-Dokumentation</a>, <a href="https://github.com/ekerzendorfer/PROTEINLABOR/blob/3ffeffabe4f61f2bc445977c0f510c56e236878d/README.md">PROTEINLABOR-Dokumentation</a>.</li>
+</ol>
+<p>Weiter zur <a href="../cox-labor/">Wirkstoffbindung im COX-LABOR</a> oder zurück zum <a href="../../teil-3/">Einstieg zu Teil 3</a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
+  Zurück zum Seitenanfang
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["content.code.copy", "navigation.indexes", "navigation.path", "navigation.top"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "In Zwischenablage kopiert", "clipboard.copy": "In Zwischenablage kopieren", "search.result.more.one": "1 weiteres Suchergebnis auf dieser Seite", "search.result.more.other": "# weitere Suchergebnisse auf dieser Seite", "search.result.none": "Keine Suchergebnisse", "search.result.one": "1 Suchergebnis", "search.result.other": "# Suchergebnisse", "search.result.placeholder": "Suchbegriff eingeben", "search.result.term.missing": "Es fehlt", "select.version": "Version ausw\u00e4hlen"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>
