@@ -12,6 +12,8 @@ Die [Timeline der Strukturaufklärung](https://ekerzendorfer.github.io/STRUKTURM
 - **Worauf beruht die dargestellte Struktur?** Auf Messdaten, einer klassischen Rechnung oder einer KI-Vorhersage?
 - **Welche Aussage ist damit möglich – und was müsste zusätzlich untersucht werden?**
 
+Die [eigene Timeline-Kursseite](proteinfaltung/timeline.md) enthält die Übersicht aller 14 Stationen, direkte Stationslinks, Bedienhinweise und einen Vorschlag für einen Unterrichtseinstieg von etwa 15–20 Minuten.
+
 ## Drei Werkstätten, drei Artikelbeispiele
 
 | Werkstatt | Leitfrage und Beispiel | Im Kurs beginnen |

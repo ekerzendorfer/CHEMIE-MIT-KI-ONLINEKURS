@@ -87,6 +87,7 @@ nav:
 
   - Kapitel 6 - Proteine und Wirkstoffdocking:
       - Überblick: proteinfaltung/index.md
+      - Faltungs-Timeline – Strukturaufklärung und KI: proteinfaltung/timeline.md
       - GEN-PROTEINWERKSTATT / GPL: proteinfaltung/gen-proteinwerkstatt.md
       - TC5b/W6G – Artikelbeispiel: proteinfaltung/tc5b-w6g.md
       - COX-LABOR – Wirkstoffdocking: proteinfaltung/cox-labor.md

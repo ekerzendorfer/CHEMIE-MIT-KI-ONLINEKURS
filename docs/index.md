@@ -9,6 +9,8 @@ Von der räumlichen Form kleiner Moleküle führt der dritte Artikel zu Proteins
 [Zu Teil 3 und den Forschungswegen](teil-3.md){ .md-button .md-button--primary }
 [Interaktive Timeline öffnen](https://ekerzendorfer.github.io/STRUKTURMODELL_TIMELINE/){ .md-button }
 
+[Zur Timeline-Kursseite mit Stationen und Unterrichtsvorschlag](proteinfaltung/timeline.md)
+
 ---
 
 ## 👨‍🏫 Über den Autor & die Motivation

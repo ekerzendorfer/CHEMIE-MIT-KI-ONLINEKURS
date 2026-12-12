@@ -4,6 +4,12 @@ Wie hängt die räumliche Gestalt eines Proteins mit seiner Funktion zusammen? U
 
 [Zu Teil 3: Vom Messen zum Modellieren](../teil-3.md){ .md-button }
 
+## Faltungs-Timeline – Strukturaufklärung und KI
+
+Die interaktive Timeline führt durch 14 Stationen der Proteinstrukturforschung. Sie verbindet chemische Modelle, Experimente und klassische Rechnungen mit den heutigen KI-Vorhersagen. Die Kursseite bietet direkte Stationslinks, Hinweise zur Bedienung und einen kurzen Unterrichtsvorschlag als Einstieg in die Forschungswege.
+
+[Zur Timeline und zum Unterrichtsvorschlag](timeline.md){ .md-button .md-button--primary }
+
 ## GEN-PROTEINWERKSTATT – von der Sequenz zur Struktur
 
 Der gemeinsame Einstieg heißt in der App **GEN-PROTEINLABOR · GPL**. Er führt zu GENLAB und PROTEINLABOR und bündelt vier Fragen: Was folgt aus einer Basenfolge? Wie bindet Acetazolamid an die Carboanhydrase? Was verändert der Austausch H94N? Und wie lässt sich ein Fluoreszenz-Farbwechsel mit einer Sequenzänderung verbinden?
