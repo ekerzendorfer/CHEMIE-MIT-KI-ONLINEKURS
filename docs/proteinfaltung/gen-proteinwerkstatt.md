@@ -5,7 +5,17 @@ Ein Basenaustausch lässt sich in einer Sequenz leicht markieren. Welche Folgen 
 Der gemeinsame Einstieg trägt in der App den Namen **GEN-PROTEINLABOR · GPL**. Von dort führen vier Forschungswege in die passenden Werkzeuge.
 
 [GPL öffnen](https://ekerzendorfer.github.io/GENLAB/previews/gpl-v0.1g/index.html){ .md-button .md-button--primary }
-[Mit TC5b/W6G beginnen](tc5b-w6g.md){ .md-button }
+
+## Vier Forschungswege zur Auswahl
+
+Wähle die Kursanleitung für die Aufgaben und die aufklappbare Auswertung oder starte direkt in der App. Alle vier Wege lassen sich ohne eigenen KI-Rechenlauf bearbeiten.
+
+| Forschungsfrage | Kursanleitung | App |
+|---|---|---|
+| **1 · Vom Codon zur Peptidkette** – Artikelbeispiel | [TC5b/W6G](tc5b-w6g.md) | [Weg 1 starten](https://ekerzendorfer.github.io/GENLAB/versions/v0.2a.7-d1/index.html?example=tc5b#tc5bGuide) |
+| **2 · Wie bindet ein Hemmstoff?** | [Acetazolamid und Zink](acetazolamid.md) | [Weg 2 starten](https://ekerzendorfer.github.io/GENLAB/previews/gpl-v0.1g/index.html#weg-2) |
+| **3 · Was verändert eine Mutation?** | [Carboanhydrase II und H94N](h94n.md) | [Weg 3 starten](https://ekerzendorfer.github.io/GENLAB/previews/gpl-v0.1g/index.html#weg-3) |
+| **4 · Wie wird aus Grün Blau?** | [CRISPR und Fluoreszenz](fluoreszenz.md) | [Weg 4 starten](https://ekerzendorfer.github.io/GENLAB/previews/gpl-v0.1g/fluoreszenz/index.html) |
 
 ## Welches Werkzeug übernimmt welche Aufgabe?
 
@@ -17,7 +27,7 @@ Der gemeinsame Einstieg trägt in der App den Namen **GEN-PROTEINLABOR · GPL**.
 
 Die vorbereiteten KI-Modelle und ihre Auswertung stehen für den TC5b-Weg bereits bereit. Eigene Strukturvorhersagen entstehen in einem externen ColabFold-Lauf und werden anschließend in GENLAB geöffnet. Die freie Sequenzarbeit ist eine freiwillige Vertiefung.
 
-## Vier Forschungswege
+## Welche Frage passt zu meiner Klasse?
 
 ### 1. Vom Codon zur Peptidkette: TC5b/W6G
 
@@ -37,7 +47,7 @@ Im PROTEINLABOR wird der experimentell bestimmte Komplex der menschlichen Carboa
 
 Als Vorbereitung bietet sich der Wirkstoffweg **MW-027** in der [Molekülwerkstatt](../molekuellabore/lernpfade.md) an. Dort lässt sich Acetazolamid zunächst als einzelnes Molekül betrachten.
 
-[Forschungsweg 2 im GPL öffnen](https://ekerzendorfer.github.io/GENLAB/previews/gpl-v0.1g/index.html#weg-2)
+[Zur Kursanleitung](acetazolamid.md) · [Forschungsweg 2 im GPL öffnen](https://ekerzendorfer.github.io/GENLAB/previews/gpl-v0.1g/index.html#weg-2)
 
 ### 3. Was verändert eine Mutation? H94N
 
@@ -47,15 +57,15 @@ Hier werden die experimentellen Strukturen **3HS4 und 2H4N** verglichen. An Posi
 
 Die beiden Strukturen stammen aus Experimenten. Sie werden nicht durch das Eingeben einer Mutation im Browser erzeugt. Auch lassen sich Unterschiede zwischen zwei experimentellen Strukturen nicht ohne Prüfung der Versuchsbedingungen ausschließlich der Mutation zuschreiben.
 
-[Forschungsweg 3 im GPL öffnen](https://ekerzendorfer.github.io/GENLAB/previews/gpl-v0.1g/index.html#weg-3)
+[Zur Kursanleitung](h94n.md) · [Forschungsweg 3 im GPL öffnen](https://ekerzendorfer.github.io/GENLAB/previews/gpl-v0.1g/index.html#weg-3)
 
 ### 4. Wie wird aus Grün Blau? Fluoreszenz und CRISPR
 
 **Leitfrage:** Wie kann eine Änderung der Basenfolge mit einem sichtbaren Fluoreszenzsignal zusammenhängen?
 
-Der vierte Forschungsweg verbindet eine editierte DNA-Sequenz mit der Aminosäureänderung und dem Fluoreszenzbeispiel. Entscheidend ist auch hier die Zuordnung der Aussage: Die Übersetzung folgt dem Code; ein Strukturmodell kann die räumliche Umgebung veranschaulichen; die beobachtete Fluoreszenz verlangt einen experimentellen Nachweis. Die Darstellung eines CRISPR-Eingriffs in der Lernumgebung ist noch kein durchgeführtes Geneditierungsexperiment.[4]
+Der vierte Forschungsweg verbindet eine editierte DNA-Sequenz mit der Aminosäureänderung und dem Fluoreszenzbeispiel. Entscheidend ist auch hier die Zuordnung der Aussage: Die Übersetzung folgt dem Code; ein Strukturmodell kann die räumliche Umgebung veranschaulichen; die beobachtete Fluoreszenz verlangt einen experimentellen Nachweis. Die Darstellung eines CRISPR-Eingriffs in der Lernumgebung ist noch kein durchgeführtes Geneditierungsexperiment.[4] In der Kursanleitung vergleichen die Lernenden die Modellzelle mit den Messpunkten aus Abb. 3B–C der Originalarbeit.[5]
 
-[Forschungsweg 4 im GPL öffnen](https://ekerzendorfer.github.io/GENLAB/previews/gpl-v0.1g/index.html#weg-4)
+[Zur Kursanleitung](fluoreszenz.md) · [Forschungsweg 4 im GPL öffnen](https://ekerzendorfer.github.io/GENLAB/previews/gpl-v0.1g/index.html#weg-4)
 
 ## Ein Forschungsprotokoll führen
 
@@ -88,5 +98,6 @@ Der eigene Colab-Lauf setzt eine nutzbare Colab-Sitzung und verfügbare Rechenre
 2. [RCSB PDB 3HS4: Human carbonic anhydrase II complexed with acetazolamide](https://www.rcsb.org/structure/3HS4), mit experimenteller Methode, Liganden und Primärpublikation.
 3. [RCSB PDB 2H4N: H94N carbonic anhydrase II complexed with acetazolamide](https://www.rcsb.org/structure/2H4N), mit experimenteller Methode und Primärpublikation.
 4. Eigene Lernmaterialien: [GPL-Einstieg und Forschungswege](https://github.com/ekerzendorfer/GENLAB/blob/961d9a527c74e8d4165d00126757917279cdc99b/previews/gpl-v0.1g/index.html), [GENLAB-Dokumentation](https://github.com/ekerzendorfer/GENLAB/blob/961d9a527c74e8d4165d00126757917279cdc99b/README.md), [PROTEINLABOR-Dokumentation](https://github.com/ekerzendorfer/PROTEINLABOR/blob/3ffeffabe4f61f2bc445977c0f510c56e236878d/README.md).
+5. [Sürün et al. (2020), Genes 11, 511](https://doi.org/10.3390/genes11050511), Abschnitt 3.4 und Abb. 3B–C zum Fluoreszenzwechsel.
 
 Weiter zur [Wirkstoffbindung im COX-LABOR](cox-labor.md) oder zurück zum [Einstieg zu Teil 3](../teil-3.md).

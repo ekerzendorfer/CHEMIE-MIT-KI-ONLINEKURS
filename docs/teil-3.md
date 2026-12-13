@@ -47,7 +47,7 @@ Die Quellen und die Grenzen der jeweiligen Vergleiche sind in den drei Forschung
 ## Material für den Unterricht
 
 - **Kleine Moleküle:** [Neun Forschungsfälle und zusätzliche Aufgaben](molekuellabore/lernpfade.md). Die Werkstatt führt das eigene Forschungsprotokoll; die Werkzeugseiten erläutern Ansicht, Rechnung und Datenherkunft.
-- **Proteine:** [TC5b/W6G mit Arbeitsaufträgen, Auswertung und Quellen](proteinfaltung/tc5b-w6g.md). Weitere Wege zu Carboanhydrase, H94N und Fluoreszenz sind über den [GPL-Einstieg](proteinfaltung/gen-proteinwerkstatt.md) erreichbar.
+- **Proteine:** [TC5b/W6G mit Arbeitsaufträgen, Auswertung und Quellen](proteinfaltung/tc5b-w6g.md). Weitere Kursanleitungen führen zu [Acetazolamid und Zink](proteinfaltung/acetazolamid.md), zur [Mutation H94N](proteinfaltung/h94n.md) und zum [Fluoreszenzwechsel von Grün zu Blau](proteinfaltung/fluoreszenz.md).
 - **Wirkstoffdocking:** [Lehrkräfteband im Kurs](proteinfaltung/cox-labor.md), [Schülerskriptum](https://ekerzendorfer.github.io/COX_LAB/docs/unterricht/COX_LAB_Forschungsskriptum_SEK2_V1.2.html) und [Materialsammlung mit Downloads](https://ekerzendorfer.github.io/COX_LAB/materialien.html).
 
 ## Ergänzung zum Artikel: Digitales Analytiklabor

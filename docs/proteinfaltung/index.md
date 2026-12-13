@@ -19,6 +19,12 @@ Für den Einstieg zu Teil 3 eignet sich **TC5b/W6G**: An einem Miniprotein mit 2
 [GEN-PROTEINWERKSTATT: Wege und Werkzeuge](gen-proteinwerkstatt.md){ .md-button .md-button--primary }
 [TC5b/W6G: geführter Forschungsweg](tc5b-w6g.md){ .md-button }
 
+Weitere Anleitungen mit Forschungsaufträgen und Auswertung
+
+- [Wie bindet ein Hemmstoff?](acetazolamid.md) – Acetazolamid am Zinkion untersuchen.
+- [Was verändert eine Mutation?](h94n.md) – lokale Bindungsgeometrie mit der Gesamtstruktur vergleichen.
+- [Wie wird aus Grün Blau?](fluoreszenz.md) – vom Chromophor zum gemessenen Fluoreszenzsignal.
+
 ## COX-LABOR – Wirkstoffdocking
 
 **Für den Einstieg in AHS SEK2:** Ibuprofen in seiner Bindungstasche untersuchen, Kontakte messen und die Ergebnisse von Boltz-2 und AlphaFold 3 mit einer experimentellen Struktur vergleichen. Der geführte Forschungsweg verbindet Beobachten, chemisches Erklären und kritisches Prüfen. Eine Vergleichsmatrix erweitert die Untersuchung auf COX-1, COX-2 und zwei Wirkstoffe.
