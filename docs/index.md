@@ -11,6 +11,12 @@ Von der räumlichen Form kleiner Moleküle führt der dritte Artikel zu Proteins
 
 [Zur Timeline-Kursseite mit Stationen und Unterrichtsvorschlag](proteinfaltung/timeline.md)
 
+## Neu für das Handy · Periodensystem und Salze
+
+Im **QUANTEN-COACH** besetzen SchülerInnen Elektronenschalen und erkunden in der Oberstufe Orbitale und Quantenzahlen. Im **SALZ-COACH** bauen sie aus Ionen Salzformeln und prüfen die Namen dazu. Beide Apps starten direkt im Handy-Browser. In Kapitel 2 finden Sie die App-Links, eine Idee für ein Klassen-Duell und zwei bebilderte Kurzanleitungen.
+
+[Zu den Handy-Apps in Kapitel 2](kapitel2.md#handy-apps){ .md-button .md-button--primary }
+
 ---
 
 ## 👨‍🏫 Über den Autor & die Motivation

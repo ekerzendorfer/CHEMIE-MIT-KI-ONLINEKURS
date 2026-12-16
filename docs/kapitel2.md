@@ -43,6 +43,44 @@ Das Übersetzen von Stoffnamen in die korrekte chemische Formelsprache ist eine 
 
 ---
 
+## Neu fürs Handy: QUANTEN-COACH und SALZ-COACH { #handy-apps }
+
+Für das Üben am Smartphone habe ich mit Google AI Studio zwei Web-Apps entwickelt. Beide öffnen sich ohne Anmeldung im Browser. Zum Einstieg empfiehlt sich das **freie Training**. So bleibt Zeit, die Belegung einer Schale oder den Index in einer Salzformel zu begründen.
+
+### QUANTEN-COACH – vom Element zur Elektronenverteilung
+
+| Stufe | Was die SchülerInnen untersuchen |
+|---|---|
+| 1 · SEK I | Die ersten 20 Elemente im Mini-PSE aufsuchen, die Schalen besetzen und typische Ionenladungen ableiten. |
+| 2 · SEK II | Für Elemente bis Krypton die Elektronenkonfiguration mit Edelgaskern und Orbitalkästchen darstellen. Die Orbitalvorschau zeigt die zugehörigen s-, p- und d-Orbitalformen. |
+| 3 · Vertiefung | Einem markierten Elektron vier Quantenzahlen zuordnen. Hinzu kommen die Aufbau-Ausnahmen Chrom und Kupfer sowie die Bildung von Übergangsmetall-Ionen. |
+
+**Einstieg mit Fluor.** Wählen Sie in Stufe 1 „Aufbau & Besetzen“. Fluor steht in der zweiten Periode und besitzt neun Elektronen. Lassen Sie die SchülerInnen die Schalen besetzen und erklären, weshalb die Aufnahme eines Elektrons zum Fluorid-Ion F⁻ führt. Im Modus „PSE- & Wertigkeits-Brücke“ kehrt sich die Aufgabe um. Jetzt soll die Klasse aus der vorgegebenen Besetzung auf das Element schließen.
+
+**Für die Oberstufe.** Lassen Sie bei einem 2p³-Beispiel begründen, warum zunächst alle drei p-Kästchen je einen Pfeil mit gleicher Richtung erhalten. In der Fehlersuche müssen die SchülerInnen die verletzte Regel benennen. Im Expertenmodus lässt sich am Beispiel Fe → Fe²⁺ untersuchen, welche beiden Elektronen abgegeben werden.
+
+[QUANTEN-COACH öffnen](https://ekerzendorfer.github.io/QUANTENCOACH_MOBILE/){ .md-button .md-button--primary }
+[Bebilderte Kurzanleitung · PDF, 6 Seiten](materialien/quanten-coach-kurzanleitung.pdf){ .md-button }
+
+### SALZ-COACH – vom Namen zur Formel und wieder zurück
+
+**Name → Formel.** Beginnen Sie in Stufe 1 mit dem geführten Modus. Am Beispiel Calciumchlorid wählen die SchülerInnen Ca²⁺ und Cl⁻ und verändern den Index am Ionenbaustein, bis die Ladungswaage ausgeglichen ist. Die Frage dazu lautet „Warum braucht ein Calcium-Ion genau zwei Chlorid-Ionen?“ Aus der Begründung ergibt sich CaCl₂. Im Experten-Eingabemodus schreiben die Lernenden die Formel selbst.
+
+**Formel → Name.** Ab Stufe 2 kommen Metalle mit mehreren Oxidationszahlen und weitere Säurereste hinzu. Bei FeCl₃ geben drei Chlorid-Ionen die Ladungsbilanz vor. Die SchülerInnen wählen im Wortbaukasten **Eisen(III)-chlorid** und begründen die römische Zahl. Mit Ca(NO₃)₂ lässt sich an derselben Stelle klären, weshalb sich die tiefgestellte Zwei auf das ganze Nitrat-Ion bezieht. Stufe 3 erweitert die Auswahl etwa um Permanganat und Oxalat.
+
+**Fehlersuche.** Beim Wischen entscheidet die Klasse, ob eine Zuordnung stimmt. Wer einen Fehler erkennt, ordnet ihn anschließend zu, etwa einer fehlenden Klammer oder einer falschen Stock-Zahl. Längeres Drücken auf einen Ionenbaustein öffnet eine Merkhilfe.
+
+[SALZ-COACH öffnen](https://ekerzendorfer.github.io/SALZCOACH_MOBILE/){ .md-button .md-button--primary }
+[Bebilderte Kurzanleitung · PDF, 5 Seiten](materialien/salz-coach-kurzanleitung.pdf){ .md-button }
+
+### Eine Übungsrunde in der Klasse oder daheim
+
+* **Klassen-Duell (5–10 Minuten).** Öffnen Sie in der gewünschten App den Tab „Duell“, wählen Sie die Stufe und schreiben Sie den erzeugten Code an die Tafel. Mit demselben Code erhalten alle dieselben 15 Aufgaben in derselben Reihenfolge. Greifen Sie anschließend eine Aufgabe auf, bei der sich die Lösungswege unterschieden haben.
+* **Gezielte Hausübung.** Über das Zahnrad lassen sich Stufe, Modus und Stoffauswahl vorgeben und per Link oder QR-Code teilen. Der Tab „Schwächen“ hilft beim individuellen Wiederholen. Der Lernstand bleibt auf dem jeweiligen Gerät.
+* **Start vom Handy.** Öffnen Sie die App beim ersten Mal mit Internetverbindung. Für den regelmäßigen Gebrauch lässt sie sich in Android/Chrome über das Browsermenü zum Startbildschirm hinzufügen, auf dem iPhone in Safari über „Teilen“ und „Zum Home-Bildschirm“. Nach dem vollständigen ersten Laden ist das Üben auch offline möglich.
+
+---
+
 ## 🧮 3. Stöchiometrie - Master PRO
 
 Dieses digitale "Chemie-Zentrum" bündelt Aufgaben zur molaren Masse, Stoffmengenberechnungen und Reaktionsumsätzen und macht die abstrakte Größe "Mol" greifbar.
